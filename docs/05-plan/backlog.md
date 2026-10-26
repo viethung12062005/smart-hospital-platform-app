@@ -9,19 +9,19 @@ Tổng: **177 task**, **701 giờ**. Mỗi task ≤ 8 giờ.
 
 | Tuần | viethung12062005 | D1 | viethung12062005 | D3 |
 |---|---|---|---|---|
-| W1 | 34 |  | 5 |  |
-| W2 | 42 | 4 | 13 | 8 |
-| W3 | 42 | 32 | 15 | 9 |
-| W4 | 36 | 17 | 18 | 11 |
-| W5 | 35 | 25 | 16 | 19 |
-| W6 | 10 | 25 | 21 | 14 |
-| W7 | 2 | 34 | 19 | 14 |
-| W8 | 2 | 21 | 32 | 22 |
+| W1 | 39 |  |  |  |
+| W2 | 46 |  | 10 | 5 |
+| W3 | 46 | 14 | 9 | 6 |
+| W4 | 41 | 12 | 16 | 9 |
+| W5 | 41 | 22 | 14 | 19 |
+| W6 | 35 | 19 | 21 | 10 |
+| W7 | 19 | 34 | 17 | 14 |
+| W8 | 9 | 16 | 32 | 22 |
 | W9 | 2 | 10 | 27 | 22 |
-| W10 | 15 |  | 4 |  |
+| W10 | 19 |  |  |  |
 | W11 | 8 |  |  | 7 |
 | W12 | 9 |  |  |  |
-| **Tổng** | **237** | **168** | **170** | **126** |
+| **Tổng** | **314** | **127** | **146** | **114** |
 
 ## Lịch sprint
 
@@ -53,11 +53,11 @@ Tổng: **177 task**, **701 giờ**. Mỗi task ≤ 8 giờ.
 | ARC-05 | Mô hình dữ liệu từng service | Bảng resource FHIR + SearchParameter cần hỗ trợ cho từng service; owner dữ liệu rõ ràng | viethung12062005 | 6 | ARC-03 | S0 | ADR-0003, ADR-0008 |
 | ARC-06 | Hợp đồng API (OpenAPI) khung cho 6 service | File openapi.yaml mỗi service với endpoint, mã lỗi OperationOutcome; lint không lỗi | viethung12062005 | 6 | ARC-05 | P1 | P2 |
 | ARC-07 | Hợp đồng sự kiện (JSON Schema) | Schema cho AppointmentBooked/Cancelled, DocumentUploaded, AuditRecorded, NoShowScored; có version | viethung12062005 | 4 | ARC-05 | P2 | P2 |
-| ARC-08 | Threat model STRIDE | Bảng mối đe dọa theo luồng dữ liệu, biện pháp giảm thiểu truy về NFR-SEC | viethung12062005 | 6 | ARC-04 | P3 | P3 |
+| ARC-08 | Threat model STRIDE | Bảng mối đe dọa theo luồng dữ liệu, biện pháp giảm thiểu truy về NFR-SEC | viethung12062005 | 6 | ARC-04 | S4 | P3 |
 | ARC-09 | Chuẩn coding & conventions cho service | Tài liệu: cấu trúc thư mục, lỗi, logging không PII, tracing, cấu hình, versioning API | viethung12062005 | 4 | ARC-03 | S0 | NFR-O4 |
 | ARC-10 | Definition of Ready/Done, quy trình PR, nhánh | Tài liệu trong docs/00; PR template phản ánh DoD | viethung12062005 | 2 | ARC-03 | S0 | NFR-D1 |
 | ARC-11 | Đặc tả dữ liệu giả (synthetic) | Quy tắc sinh bệnh nhân, bác sĩ, lịch, lần khám tiếng Việt; không dùng dữ liệu thật | viethung12062005 | 3 | ARC-05 | S0 | NFR-SEC9 |
-| ARC-12 | Kế hoạch kiểm thử (test strategy) | Mức test, ngưỡng coverage, kịch bản load/failure test map với NFR | viethung12062005 | 4 | ARC-02 | P3 | P4 |
+| ARC-12 | Kế hoạch kiểm thử (test strategy) | Mức test, ngưỡng coverage, kịch bản load/failure test map với NFR | viethung12062005 | 4 | ARC-02 | S3 | P4 |
 | ARC-13 | Sprint review + planning S1 | Demo, cập nhật trạng thái backlog, rủi ro; biên bản ngắn | viethung12062005 | 2 |  | S1 | PM |
 | ARC-14 | Sprint review + planning S2 | Demo, cập nhật trạng thái backlog, rủi ro; biên bản ngắn | viethung12062005 | 2 |  | S2 | PM |
 | ARC-15 | Sprint review + planning S3 | Demo, cập nhật trạng thái backlog, rủi ro; biên bản ngắn | viethung12062005 | 2 |  | S3 | PM |
@@ -72,9 +72,9 @@ Tổng: **177 task**, **701 giờ**. Mỗi task ≤ 8 giờ.
 | GOV-01 | Tạo 4 repo theo ADR-0010 | 4 repo tồn tại, README mô tả trách nhiệm, visibility đúng | viethung12062005 | 1 | ARC-03 | S0 | ADR-0010 |
 | GOV-02 | Ruleset bảo vệ nhánh main cho 4 repo | Bắt buộc PR, 1 review, CI xanh, cấm force-push; bot GitOps được bypass ở shp-gitops | viethung12062005 | 2 | GOV-01 | S0 | ADR-0009 |
 | GOV-03 | CODEOWNERS + PR template + issue template | PR vào infra/gitops-prod cần SA duyệt; template có checklist DoD | viethung12062005 | 2 | GOV-01 | S0 | NFR-D1 |
-| GOV-04 | GitHub Environments và người duyệt | deploy-dev/staging/prod, infra-<env>, infra-<env>-destroy có reviewer và wait timer theo ADR-0009 | viethung12062005 | 2 | GOV-01 | P1 | ADR-0009 |
-| GOV-05 | GitHub App bot cho GitOps | App chỉ có quyền contents:write trên shp-gitops; secret lưu ở org/repo secret | viethung12062005 | 2 | GOV-01 | P1 | ADR-0010 |
-| GOV-06 | Dependabot cho actions, nuget, pip, docker, terraform | dependabot.yml ở mỗi repo; action được ghim theo commit SHA | viethung12062005 | 2 | GOV-01 | P3 | NFR-SEC6 |
+| GOV-04 | GitHub Environments và người duyệt | deploy-dev/staging/prod, infra-<env>, infra-<env>-destroy có reviewer và wait timer theo ADR-0009 | viethung12062005 | 2 | GOV-01 | P2 | ADR-0009 |
+| GOV-05 | GitHub App bot cho GitOps | App chỉ có quyền contents:write trên shp-gitops; secret lưu ở org/repo secret | viethung12062005 | 2 | GOV-01 | P2 | ADR-0010 |
+| GOV-06 | Dependabot cho actions, nuget, pip, docker, terraform | dependabot.yml ở mỗi repo; action được ghim theo commit SHA | viethung12062005 | 2 | GOV-01 | S3 | NFR-SEC6 |
 | GOV-07 | GitHub Project + import backlog | Project board có cột Todo/In progress/Review/Done, field Sprint/Owner/Estimate; backlog.csv được import | viethung12062005 | 2 | GOV-01 | S0 | PM |
 
 ## IAC — Hạ tầng Azure bằng Terraform
@@ -84,7 +84,7 @@ Tổng: **177 task**, **701 giờ**. Mỗi task ≤ 8 giờ.
 | IAC-01 | Stack bootstrap: RG shared, state storage | Storage account có versioning, soft delete, tắt shared key; state truy cập bằng Entra ID | viethung12062005 | 3 | GOV-01 | P1 | NFR-D3 |
 | IAC-02 | Bootstrap: Azure Container Registry | ACR tắt admin user; retention policy; output login server | viethung12062005 | 2 | IAC-01 | P1 | ADR-0009 |
 | IAC-03 | Bootstrap: identity OIDC cho GitHub | Identity plan (read), apply-<env>, acr-push; federated credential theo repo + environment; RBAC tối thiểu | viethung12062005 | 4 | IAC-01 | P1 | NFR-SEC4 |
-| IAC-04 | Bootstrap: budget alert + chính sách tag | Budget cảnh báo 50/80/100%; tag shp-env, created-at, ttl-hours bắt buộc | viethung12062005 | 2 | IAC-01 | P1 | NFR-C1, C3 |
+| IAC-04 | Bootstrap: budget alert + chính sách tag | Budget cảnh báo 50/80/100%; tag shp-env, created-at, ttl-hours bắt buộc | viethung12062005 | 2 | IAC-01 | P2 | NFR-C1, C3 |
 | IAC-05 | Module network | VNet, subnet AKS/private endpoint/Postgres (delegated), private DNS zones; validate + tflint sạch | viethung12062005 | 5 | IAC-01 | P2 | NFR-SEC7 |
 | IAC-06 | Module monitoring | Log Analytics, Azure Monitor workspace (Prometheus), Managed Grafana, App Insights | viethung12062005 | 4 | IAC-05 | P2 | NFR-O1, O2 |
 | IAC-07 | Module aks | Azure CNI overlay + Cilium, Workload Identity, KV CSI, Azure RBAC, tắt local account, 3 node pool, 3 zone | viethung12062005 | 8 | IAC-05, IAC-06 | P2 | ADR-0004 |
@@ -93,8 +93,8 @@ Tổng: **177 task**, **701 giờ**. Mỗi task ≤ 8 giờ.
 | IAC-10 | Module mongodb (Cosmos DB for MongoDB vCore) | Cluster private endpoint; mật khẩu sinh bằng random_password lưu Key Vault, không nằm trong code | viethung12062005 | 4 | IAC-05, IAC-08 | P3 | ADR-0008 |
 | IAC-11 | Module redis | Private endpoint, Entra auth, TLS only | viethung12062005 | 2 | IAC-05 | P3 | ADR-0008 |
 | IAC-12 | Module storage | Container documents + audit (immutability WORM), lifecycle Hot->Cool 30 ngày, tắt shared key | viethung12062005 | 4 | IAC-05 | P3 | NFR-A5, SEC5 |
-| IAC-13 | Module service bus | Namespace tắt local auth; RBAC cho service | viethung12062005 | 2 | IAC-05 | P3 | ADR-0001 |
-| IAC-14 | Module ai-search | Tắt API key (RBAC only), SKU theo biến môi trường | viethung12062005 | 2 | IAC-05 | P3 | ADR-0008 |
+| IAC-13 | Module service bus | Namespace tắt local auth; RBAC cho service | viethung12062005 | 2 | IAC-05 | P4 | ADR-0001 |
+| IAC-14 | Module ai-search | Tắt API key (RBAC only), SKU theo biến môi trường | viethung12062005 | 2 | IAC-05 | P4 | ADR-0008 |
 | IAC-15 | Module workload identity cho service | Mỗi service một UAMI + federated credential (namespace/serviceaccount) + role tới đúng kho dữ liệu | viethung12062005 | 4 | IAC-07 | P4 | NFR-SEC4 |
 | IAC-16 | Module identity ứng dụng (Entra ID) | App registration API + SPA, app roles patient/doctor/nurse/admin/dpo, user thử nghiệm giả | viethung12062005 | 4 | IAC-01 | P4 | UC-08, NFR-SEC1 |
 | IAC-17 | Stack envs/dev, staging, prod + sizing | 3 stack gọi module; tfvars khác nhau về SKU/HA/spot; plan chạy được | viethung12062005 | 4 | IAC-05..IAC-16 | P4 | NFR-D4 |
@@ -104,28 +104,28 @@ Tổng: **177 task**, **701 giờ**. Mỗi task ≤ 8 giờ.
 | ID | Task | Tiêu chí nghiệm thu | Owner | Giờ | Phụ thuộc | Sprint | Truy vết |
 |---|---|---|---|---|---|---|---|
 | CIT-01 | Reusable workflow .NET CI | format check, build warn-as-error, test + ngưỡng coverage, quét package lỗ hổng; dùng được từ repo khác | viethung12062005 | 4 | GOV-01 | P1 | ADR-0009 |
-| CIT-02 | Reusable workflow Python CI | ruff lint+format, mypy, pytest + coverage, pip-audit | viethung12062005 | 3 | GOV-01 | P2 | ADR-0009 |
+| CIT-02 | Reusable workflow Python CI | ruff lint+format, mypy, pytest + coverage, pip-audit | viethung12062005 | 3 | GOV-01 | P3 | ADR-0009 |
 | CIT-03 | Reusable workflow container | hadolint, buildx build, Trivy chặn High/Critical, SBOM, ký cosign keyless, push ACR chỉ ở main, output digest | viethung12062005 | 5 | IAC-02, IAC-03 | P1 | NFR-SEC6 |
-| CIT-04 | Reusable workflow Helm validate | helm lint, render từng môi trường, kubeconform strict, Trivy config | viethung12062005 | 3 | GOP-01 | P2 | ADR-0009 |
+| CIT-04 | Reusable workflow Helm validate | helm lint, render từng môi trường, kubeconform strict, Trivy config | viethung12062005 | 3 | GOP-01 | P3 | ADR-0009 |
 | CIT-05 | Reusable workflow Terraform checks + plan | fmt, validate, tflint, Trivy config, plan + tóm tắt vào job summary; plan qua OIDC read-only | viethung12062005 | 4 | IAC-03 | P1 | NFR-D3 |
 | CIT-06 | Reusable workflow GitOps update/promote | Cập nhật digest vào shp-gitops; dev commit sau approval; staging/prod mở PR sau approval | viethung12062005 | 4 | GOV-05 | P2 | ADR-0009 |
 | CIT-07 | Workflow kiểm tra chung cho mọi PR | gitleaks, actionlint, dependency review, CodeQL (csharp, python, actions) | viethung12062005 | 3 | GOV-01 | P2 | NFR-SEC6 |
-| CIT-08 | Caller workflow mẫu cho service + script sinh | Script tạo svc-<name>.yml từ template với path filter đúng | viethung12062005 | 2 | CIT-01, CIT-02, CIT-03, CIT-06 | P2 | ADR-0009 |
-| CIT-09 | Phát hành templates có version | Tag vX.Y.Z trên shp-platform-templates; chart push OCI lên ACR; CHANGELOG | viethung12062005 | 2 | CIT-01, GOP-01 | P3 | ADR-0010 |
+| CIT-08 | Caller workflow mẫu cho service + script sinh | Script tạo svc-<name>.yml từ template với path filter đúng | viethung12062005 | 2 | CIT-01, CIT-02, CIT-03, CIT-06 | P3 | ADR-0009 |
+| CIT-09 | Phát hành templates có version | Tag vX.Y.Z trên shp-platform-templates; chart push OCI lên ACR; CHANGELOG | viethung12062005 | 2 | CIT-01, GOP-01 | S3 | ADR-0010 |
 
 ## GOP — Helm & GitOps (Argo CD)
 
 | ID | Task | Tiêu chí nghiệm thu | Owner | Giờ | Phụ thuộc | Sprint | Truy vết |
 |---|---|---|---|---|---|---|---|
 | GOP-01 | Helm chart chung microservice | Deployment/Rollout, Service, HPA/KEDA, PDB, NetworkPolicy, HTTPRoute, ServiceAccount WI, SecretProviderClass; values.schema.json | viethung12062005 | 8 | ARC-09 | P1 | ADR-0004 |
-| GOP-02 | Unit test cho chart | helm-unittest cho các tổ hợp values chính; chạy trong CI | viethung12062005 | 3 | GOP-01 | P2 | ADR-0009 |
+| GOP-02 | Unit test cho chart | helm-unittest cho các tổ hợp values chính; chạy trong CI | viethung12062005 | 3 | GOP-01 | S3 | ADR-0009 |
 | GOP-03 | Chart bootstrap Argo CD | AppProject, ApplicationSet platform + services theo môi trường; app-of-apps | viethung12062005 | 6 | GOP-01 | P2 | ADR-0009 |
-| GOP-04 | Platform add-on: Argo Rollouts, KEDA, cert-manager | Application ghim version chart; values theo môi trường | viethung12062005 | 3 | GOP-03 | P2 | NFR-A7, S1 |
-| GOP-05 | Platform add-on: Envoy Gateway (Gateway API) | GatewayClass/Gateway, TLS qua cert-manager | viethung12062005 | 3 | GOP-04 | P2 | NFR-SEC3 |
-| GOP-06 | Platform add-on: OpenTelemetry Collector | Nhận OTLP, xuất sang Azure Monitor; local xuất sang Grafana stack | viethung12062005 | 3 | GOP-03 | P2 | NFR-O1 |
-| GOP-07 | Kyverno + policy | Chỉ image đã ký từ ACR, cấm tag latest, bắt buộc resources/probes, PSS restricted; Enforce | viethung12062005 | 4 | GOP-03 | P2 | NFR-SEC6 |
-| GOP-08 | NetworkPolicy default-deny + namespace | Namespace có nhãn PSA restricted; chỉ mở luồng đã thiết kế | viethung12062005 | 2 | GOP-03 | P2 | NFR-SEC7 |
-| GOP-09 | Canary prod với Argo Rollouts | Bước 10%-50%-100%, dừng chờ promote thủ công, rollback tự động khi lỗi | viethung12062005 | 3 | GOP-04 | P4 | NFR-A7, D2 |
+| GOP-04 | Platform add-on: Argo Rollouts, KEDA, cert-manager | Application ghim version chart; values theo môi trường | viethung12062005 | 3 | GOP-03 | P3 | NFR-A7, S1 |
+| GOP-05 | Platform add-on: Envoy Gateway (Gateway API) | GatewayClass/Gateway, TLS qua cert-manager | viethung12062005 | 3 | GOP-04 | P3 | NFR-SEC3 |
+| GOP-06 | Platform add-on: OpenTelemetry Collector | Nhận OTLP, xuất sang Azure Monitor; local xuất sang Grafana stack | viethung12062005 | 3 | GOP-03 | P3 | NFR-O1 |
+| GOP-07 | Kyverno + policy | Chỉ image đã ký từ ACR, cấm tag latest, bắt buộc resources/probes, PSS restricted; Enforce | viethung12062005 | 4 | GOP-03 | P4 | NFR-SEC6 |
+| GOP-08 | NetworkPolicy default-deny + namespace | Namespace có nhãn PSA restricted; chỉ mở luồng đã thiết kế | viethung12062005 | 2 | GOP-03 | P4 | NFR-SEC7 |
+| GOP-09 | Canary prod với Argo Rollouts | Bước 10%-50%-100%, dừng chờ promote thủ công, rollback tự động khi lỗi | viethung12062005 | 3 | GOP-04 | S4 | NFR-A7, D2 |
 
 ## ENV — Vòng đời môi trường ephemeral
 
@@ -133,17 +133,17 @@ Tổng: **177 task**, **701 giờ**. Mỗi task ≤ 8 giờ.
 |---|---|---|---|---|---|---|---|
 | ENV-01 | Workflow env-provision | plan -> approval infra-<env> -> apply -> cài Argo CD + bootstrap -> chờ healthy -> seed dữ liệu giả -> smoke test | viethung12062005 | 6 | IAC-17, GOP-03 | P4 | ADR-0009 |
 | ENV-02 | Workflow env-destroy | Gõ đúng tên môi trường + approval infra-<env>-destroy; destroy sạch, kiểm tra không còn resource | viethung12062005 | 2 | IAC-17 | P4 | ADR-0009 |
-| ENV-03 | Workflow cost-guard | Chạy theo lịch; liệt kê môi trường sống quá TTL; mở/cập nhật issue cảnh báo (không tự hủy) | viethung12062005 | 2 | IAC-04 | P4 | NFR-C1 |
-| ENV-04 | Runbook vòng đời môi trường | Hướng dẫn dựng/kiểm thử/hủy, thời gian dự kiến, xử lý sự cố thường gặp | viethung12062005 | 2 | ENV-01, ENV-02 | P4 | NFR-D3 |
-| ENV-05 | Diễn tập G4 | Service mẫu đi dev -> staging -> prod chỉ qua pipeline; rollback < 5 phút; image chưa ký bị chặn; destroy; có bằng chứng | viethung12062005 | 4 | ENV-01, LOC-03, LOC-04, GOP-09 | P4 | Gate G4 |
+| ENV-03 | Workflow cost-guard | Chạy theo lịch; liệt kê môi trường sống quá TTL; mở/cập nhật issue cảnh báo (không tự hủy) | viethung12062005 | 2 | IAC-04 | S3 | NFR-C1 |
+| ENV-04 | Runbook vòng đời môi trường | Hướng dẫn dựng/kiểm thử/hủy, thời gian dự kiến, xử lý sự cố thường gặp | viethung12062005 | 2 | ENV-01, ENV-02 | S3 | NFR-D3 |
+| ENV-05 | Diễn tập G4 | Service mẫu đi dev -> staging -> prod chỉ qua pipeline; rollback bằng GitOps revert < 5 phút; image chưa ký bị chặn; destroy; có bằng chứng | viethung12062005 | 4 | ENV-01, LOC-03, LOC-04, GOP-07 | P4 | Gate G4 |
 
 ## OBS — Observability nền
 
 | ID | Task | Tiêu chí nghiệm thu | Owner | Giờ | Phụ thuộc | Sprint | Truy vết |
 |---|---|---|---|---|---|---|---|
 | OBS-01 | Dashboard RED chuẩn cho mọi service | Grafana dashboard theo nhãn service: rate, errors, duration p50/p95/p99 | viethung12062005 | 3 | GOP-06 | S3 | NFR-O2 |
-| OBS-02 | SLO + cảnh báo burn rate | SLO cho NFR-A1, P1, P2; cảnh báo multi-window burn rate | viethung12062005 | 3 | OBS-01 | S3 | NFR-O2, O3 |
-| OBS-03 | Cảnh báo DLQ và lỗi pipeline | Cảnh báo khi dead-letter có message, cert sắp hết hạn, Argo CD app degraded | viethung12062005 | 2 | OBS-01 | S3 | NFR-O3 |
+| OBS-02 | SLO + cảnh báo burn rate | SLO cho NFR-A1, P1, P2; cảnh báo multi-window burn rate | viethung12062005 | 3 | OBS-01 | S4 | NFR-O2, O3 |
+| OBS-03 | Cảnh báo DLQ và lỗi pipeline | Cảnh báo khi dead-letter có message, cert sắp hết hạn, Argo CD app degraded | viethung12062005 | 2 | OBS-01 | S5 | NFR-O3 |
 
 ## LOC — Môi trường phát triển local & walking skeleton
 
@@ -153,7 +153,7 @@ Tổng: **177 task**, **701 giờ**. Mỗi task ≤ 8 giờ.
 | LOC-02 | Keycloak realm local | Realm export với role patient/doctor/nurse/admin/dpo, claim fhir_user, user giả | viethung12062005 | 3 | LOC-01 | P1 | NFR-SEC1 |
 | LOC-03 | Walking skeleton .NET | Service mẫu: health, info, OTel, Dockerfile chiseled non-root; chạy qua pipeline template | viethung12062005 | 4 | ARC-09 | P1 | Gate G4 |
 | LOC-04 | Walking skeleton Python | FastAPI: health, info, OTel, Dockerfile non-root; chạy qua pipeline template | viethung12062005 | 3 | ARC-09 | P1 | Gate G4 |
-| LOC-05 | Cluster local bằng kind | Script dựng kind + cài chart chung cho service mẫu | viethung12062005 | 3 | GOP-01, LOC-03 | P2 | NFR-I3 |
+| LOC-05 | Cluster local bằng kind | Script dựng kind + cài chart chung cho service mẫu | viethung12062005 | 3 | GOP-01, LOC-03 | S3 | NFR-I3 |
 | LOC-06 | Bộ sinh dữ liệu giả | CLI sinh bệnh nhân/bác sĩ/lịch tiếng Việt theo ARC-11; seed được cả local và cloud | viethung12062005 | 6 | ARC-11 | P1 | NFR-SEC9 |
 | LOC-07 | Hướng dẫn onboarding dev | Từ clone repo đến chạy local và mở PR đầu tiên trong < 1 giờ | viethung12062005 | 2 | LOC-01, LOC-03 | P2 | PM |
 
@@ -170,7 +170,7 @@ Tổng: **177 task**, **701 giờ**. Mỗi task ≤ 8 giờ.
 | SHR-07 | Messaging + transactional outbox | MassTransit RabbitMQ (local) / Service Bus (cloud); outbox publisher; test giao hàng ít nhất một lần | viethung12062005 | 6 | SHR-03 | S1 | ADR-0005 |
 | SHR-08 | Audit client middleware | Mọi đọc/ghi dữ liệu bệnh nhân và mọi 403 phát AuditRecorded | viethung12062005 | 4 | SHR-07 | S1 | NFR-SEC5 |
 | SHR-09 | Test kit dùng chung | Testcontainers fixture, test auth handler giả lập role, helper ma trận phân quyền | viethung12062005 | 4 | SHR-04 | P2 | NFR-SEC2 |
-| SHR-10 | Đóng gói NuGet nội bộ | Thư viện phát hành lên GitHub Packages có version; service tham chiếu theo version | viethung12062005 | 3 | SHR-01 | S1 | ADR-0010 |
+| SHR-10 | Đóng gói NuGet nội bộ | Thư viện phát hành lên GitHub Packages có version; service tham chiếu theo version | viethung12062005 | 3 | SHR-01 | S4 | ADR-0010 |
 
 ## SCH — Scheduling service
 
@@ -298,7 +298,7 @@ Tổng: **177 task**, **701 giờ**. Mỗi task ≤ 8 giờ.
 | WEB-07 | Giao diện AI: trợ lý, tóm tắt, duyệt trích xuất | Hiển thị trích dẫn, nhãn do AI tạo | viethung12062005 | 8 | WEB-01, AI-07 | S5 | UC-11..13 |
 | WEB-08 | Widget chatbot (Could) | Hội thoại + bước xác nhận | viethung12062005 | 4 | WEB-07, AI-13 | S6 | UC-14 |
 | WEB-09 | Màn hình audit cho DPO | Lọc, xuất CSV | viethung12062005 | 4 | WEB-01, AUD-04 | S6 | UC-09 |
-| WEB-10 | Pipeline + chart cho web | Container nginx non-root dùng chart chung | viethung12062005 | 2 | WEB-01, CIT-08 | S2 | ADR-0009 |
+| WEB-10 | Pipeline + chart cho web | Container nginx non-root dùng chart chung | viethung12062005 | 2 | WEB-01, CIT-08 | S3 | ADR-0009 |
 
 ## PRD — Production engineering & bảo vệ
 
