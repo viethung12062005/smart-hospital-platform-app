@@ -1229,7 +1229,7 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 | AI-01 | Bootstrap MongoDB ai + script tạo index AI Search kb-chunks-v1 (và OpenSearch local) | viethung12062005 | 3 | W4 |
 | AI-02 | Parser tài liệu: PDF, DOCX, Markdown → văn bản có cấu trúc (mục, trang) | viethung12062005 | 3 | W4 |
 | AI-03 | Chunker: 600 token, overlap 80, tách theo tiêu đề mục | viethung12062005 | 4 | W4 |
-| AI-04 | Embedding + upsert/xóa index; thay version không có khoảng trống | viethung12062005 | 4 | W5 |
+| AI-04 | Embedding bge-m3 local (Ollama, 1024 chiều) + upsert/xóa index; thay version không có khoảng trống | viethung12062005 | 4 | W5 |
 | AI-05 | API kho tri thức (AI9): tải lên, duyệt, thay file, gỡ; quyền Admin/Doctor khoa | viethung12062005 | 4 | W5 |
 | WEB-31 | Giao diện quản lý kho tri thức và xem chi phí AI (Admin) | viethung12062005 | 4 | W7 |
 | AI-32 | Test ma trận phân quyền và hợp đồng event cho ai-service | viethung12062005 | 4 | W10 |
@@ -1253,7 +1253,7 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
 | PY-02 | Client on-behalf-of (Entra OBO, Keycloak RFC 8693 token exchange) | viethung12062005 | 3 | W2 |
-| AI-06 | Truy xuất hybrid + semantic rerank + security trimming theo role/khoa; xuống cấp khi embedding/reranker lỗi | viethung12062005 | 4 | W5 |
+| AI-06 | Truy xuất hybrid (RRF, rerank cross-encoder tùy chọn theo eval) + security trimming theo role/khoa; xuống cấp khi embedding/reranker lỗi | viethung12062005 | 4 | W5 |
 | AI-07 | Prompt template có version + lắp ngữ cảnh trong giới hạn token | viethung12062005 | 3 | W5 |
 | AI-08 | Sinh câu trả lời + kiểm tra trích dẫn khớp chunk + quy tắc answered=false | viethung12062005 | 4 | W5 |
 | AI-09 | API hỏi trợ lý (AI1) + SSE stream, event reset khi chuyển model | viethung12062005 | 4 | W6 |
@@ -1300,13 +1300,13 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
 | PY-06 | Bộ che PII (tên, SĐT, email, địa chỉ, mã định danh → token giả có bản đồ ngược) | viethung12062005 | 4 | W2 |
-| PY-07 | Giao diện LLM provider + adapter Azure OpenAI, Anthropic, Ollama + provider giả cho test | viethung12062005 | 4 | W2 |
+| PY-07 | Giao diện LLM provider + adapter DeepSeek, Gemini, Ollama (OpenAI-compatible) + redact PII bắt buộc + provider giả cho test | viethung12062005 | 4 | W2 |
 | PY-08 | Router: chuỗi model theo tác vụ, timeout, chuyển model kế, kết quả cuối cùng khi hết chuỗi | viethung12062005 | 4 | W2 |
 | AI-13 | Theo dõi token/chi phí/fallback + API usage (AI10) + cảnh báo 80% ngân sách | viethung12062005 | 3 | W3 |
 | PY-09 | Circuit breaker + hạn mức token/ngày + metric theo model | viethung12062005 | 3 | W3 |
 | AI-09 | API hỏi trợ lý (AI1) + SSE stream, event reset khi chuyển model | viethung12062005 | 4 | W6 |
 | AI-18 | Chạy eval cho từng model trong chuỗi fallback và lập báo cáo so sánh | viethung12062005 | 3 | W7 |
-| IAC-19 | Module Azure OpenAI + Document Intelligence và các deployment | viethung12062005 | 4 | W7 |
+| IAC-19 | Node pool ai chạy Ollama (bge-m3, qwen2.5) + secret API key DeepSeek/Gemini trong Key Vault | viethung12062005 | 4 | W7 |
 | AI-33 | Báo cáo token và chi phí theo tác vụ/model | viethung12062005 | 3 | W11 |
 
 ## US-056
@@ -1393,7 +1393,7 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 |---|---|---|---|---|
 | PY-03 | Consumer CloudEvents Python: validate schema, inbox (Mongo/Postgres), retry/DLQ | viethung12062005 | 4 | W4 |
 | AI-22 | Mô hình job trích xuất + consumer document-uploaded + state machine + retry/DLQ | viethung12062005 | 4 | W8 |
-| AI-23 | Bước OCR: Azure Document Intelligence, dự phòng Tesseract; văn bản lưu Blob | viethung12062005 | 4 | W9 |
+| AI-23 | Bước OCR bằng Tesseract (local); văn bản lưu Blob | viethung12062005 | 4 | W9 |
 | AI-24 | Phân loại + trích trường bằng LLM theo schema + validator giá trị/đơn vị + độ tin cậy | viethung12062005 | 4 | W9 |
 | AI-25 | API danh sách và chi tiết trích xuất (AI5) kèm vị trí trường để tô trên tài liệu | viethung12062005 | 3 | W9 |
 | DOC-10 | API nội bộ (D8, D9) + consumer patient-merged | viethung12062005 | 3 | W9 |
