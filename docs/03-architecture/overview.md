@@ -244,7 +244,7 @@ Ghi chú:
   Gateway là WebFlux nên chỉ dùng `shp-security` + `shp-service-defaults`, không kéo Spring MVC.
 - Schema event và ma trận phân quyền được **nhúng vào jar lúc build**, nên service luôn chạy đúng bản đã review.
 - Mọi service hiện thực đúng `contracts/openapi`; `contracts/db/*.js` khởi tạo collection cho notification/ml.
-- `ai`, `ml` đọc cùng schema/matrix qua thư viện Python (PY-01..05, D3).
+- `ai`, `ml` đọc cùng schema/matrix qua thư viện Python (PY-01..05, SA).
 
 | Module | Vai trò | Ai sửa |
 |---|---|---|
@@ -255,7 +255,7 @@ Ghi chú:
 | `shp-web` | Bắt lỗi → Problem Details; `@RequireShpAuthz` (test đỏ nếu endpoint quên); phân giải danh tính `sub → Patient/…`; `IdempotencyKeys` | viethung12062005 |
 | `shp-data-postgres` | Outbox + relay (`SKIP LOCKED`), inbox, Idempotency-Key, sink audit — bảng do Flyway tạo | viethung12062005 |
 | `shp-data-mongo` | Như trên cho MongoDB (`findAndModify` + `lockedUntil`), `MongoMessaging.inTransaction` | viethung12062005 |
-| `services/*` (trừ gateway) | Controller, nghiệp vụ, truy cập dữ liệu, consumer của service | D1 (scheduling, notification) · D2 (clinical, document, audit) · D3 (ai, ml) |
+| `services/*` (trừ gateway) | Controller, nghiệp vụ, truy cập dữ liệu, consumer của service | D1 (scheduling) · D2 (clinical) · D3 (notification, document, audit, gateway) · SA (ai, ml, Keycloak) |
 
 ## 4. Bên trong một service Java
 

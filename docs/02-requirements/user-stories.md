@@ -9,7 +9,7 @@ Tổng: **79 story** — Must 51, Should 25, Could 3.
 
 | ID | Story | Vai trò | MoSCoW | UC | Task | Giờ |
 |---|---|---|---|---|---|---|
-| [US-001](#us-001) | Bệnh nhân tự đăng ký hồ sơ | Bệnh nhân | Must | UC-01 | 8 | 40 |
+| [US-001](#us-001) | Bệnh nhân tự đăng ký hồ sơ | Bệnh nhân | Must | UC-01 | 11 | 40 |
 | [US-002](#us-002) | Bệnh nhân xem và cập nhật hồ sơ của mình | Bệnh nhân | Must | UC-01 | 4 | 16 |
 | [US-003](#us-003) | Điều dưỡng đăng ký bệnh nhân tại quầy | Điều dưỡng | Must | UC-01 | 3 | 9 |
 | [US-004](#us-004) | Điều dưỡng gộp hồ sơ trùng | Điều dưỡng | Should | UC-01 | 4 | 12 |
@@ -21,7 +21,7 @@ Tổng: **79 story** — Must 51, Should 25, Could 3.
 | [US-005](#us-005) | Bệnh nhân chọn kênh và thiết bị nhận thông báo | Bệnh nhân | Should | UC-07 | 3 | 10 |
 | [US-006](#us-006) | Quản trị viên quản lý nhân sự lâm sàng | Quản trị viên | Must | UC-08 | 2 | 8 |
 | [US-007](#us-007) | Quản trị viên liên kết và khóa tài khoản | Quản trị viên | Must | UC-08 | 2 | 7 |
-| [US-008](#us-008) | Nhân viên bắt buộc dùng MFA | Quản trị viên | Must | UC-08 | 6 | 28 |
+| [US-008](#us-008) | Nhân viên bắt buộc dùng MFA | Quản trị viên | Must | UC-08 | 8 | 28 |
 | [US-009](#us-009) | Điều dưỡng tạo lịch làm việc cho bác sĩ | Điều dưỡng | Must | UC-02 | 6 | 20 |
 | [US-010](#us-010) | Điều dưỡng đặt mẫu lịch tuần | Điều dưỡng | Must | UC-02 | 2 | 8 |
 | [US-011](#us-011) | Hệ thống sinh slot từ mẫu tuần | Hệ thống | Must | UC-02 | 5 | 14 |
@@ -66,7 +66,7 @@ Tổng: **79 story** — Must 51, Should 25, Could 3.
 | [US-050](#us-050) | DPO xuất báo cáo audit và kiểm tra toàn vẹn | Cán bộ DPO | Should | UC-09 | 3 | 12 |
 | [US-051](#us-051) | DPO xem xét các lần break-glass | Cán bộ DPO | Should | UC-10 | 2 | 8 |
 | [US-052](#us-052) | Quản trị viên quản lý kho tri thức | Quản trị viên | Must | UC-11 | 7 | 26 |
-| [US-053](#us-053) | Bác sĩ/điều dưỡng hỏi trợ lý và nhận câu trả lời có trích dẫn | Bác sĩ | Must | UC-11 | 9 | 36 |
+| [US-053](#us-053) | Bác sĩ/điều dưỡng hỏi trợ lý và nhận câu trả lời có trích dẫn | Bác sĩ | Must | UC-11 | 10 | 36 |
 | [US-054](#us-054) | Trợ lý kháng prompt injection | Bác sĩ | Must | UC-11 | 3 | 10 |
 | [US-055](#us-055) | Trợ lý vẫn hoạt động khi model lỗi | Bác sĩ | Must | UC-11 | 9 | 32 |
 | [US-056](#us-056) | Người dùng đánh giá câu trả lời của trợ lý | Bác sĩ | Could | UC-11 | 2 | 7 |
@@ -83,7 +83,7 @@ Tổng: **79 story** — Must 51, Should 25, Could 3.
 | [US-072](#us-072) | Đánh giá mô hình theo nhóm con và có model card | Nhóm dự án | Should | UC-15 | 2 | 7 |
 | [US-073](#us-073) | Triển khai model mới bằng canary tự động | DevOps | Should | UC-15 | 3 | 12 |
 | [US-074](#us-074) | Huấn luyện lại tự động khi có drift | Hệ thống | Should | UC-15 | 3 | 12 |
-| [US-066](#us-066) | Người dùng đăng nhập và thấy giao diện theo vai trò | Người dùng | Must | UC-08 | 9 | 36 |
+| [US-066](#us-066) | Người dùng đăng nhập và thấy giao diện theo vai trò | Người dùng | Must | UC-08 | 11 | 36 |
 | [US-067](#us-067) | Khôi phục dữ liệu về một thời điểm | Quản trị viên | Must | UC-16 | 3 | 12 |
 | [US-068](#us-068) | Hệ thống chịu tải mở slot lúc 07:00 | Nhóm dự án | Must | UC-03 | 5 | 19 |
 | [US-069](#us-069) | Hệ thống chịu lỗi phụ thuộc | Nhóm dự án | Must |  | 2 | 9 |
@@ -159,11 +159,14 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 | CLN-02 | Validator profile cho Patient, Practitioner, PractitionerRole (cardinality, value set) | viethung12062005 | 4 | W3 |
 | CLN-03 | Patient repository: sinh MRN BN-YYYY-NNNNNN, nameTokens bỏ dấu, chuẩn hóa SĐT E.164 | viethung12062005 | 4 | W5 |
 | CLN-04 | Phát hiện trùng hồ sơ theo SĐT + ngày sinh | viethung12062005 | 2 | W5 |
-| CLN-05 | API đăng ký bệnh nhân (C1) + tạo identity_links | viethung12062005 | 4 | W6 |
-| IAM-01 | Keycloak trên cụm (ADR-0017) | viethung12062005 | 8 | W7 |
-| IAM-03 | Giao diện đăng nhập, đăng ký, quên mật khẩu tiếng Việt | viethung12062005 | 6 | W7 |
-| IAM-04 | Authenticator mã OTP (SPI Keycloak) gọi notification N8, N9 (Zalo trước, SMS sau) | viethung12062005 | 8 | W8 |
-| WEB-27 | Màn hình hồ sơ: đăng ký, xem/sửa hồ sơ của tôi, đăng ký tại quầy | viethung12062005 | 4 | W8 |
+| CLN-05 | API đăng ký bệnh nhân (C1) + tạo identity_links | viethung12062005 | 4 | W5 |
+| WEB-27 | Màn hình hồ sơ: đăng ký, xem/sửa hồ sơ của tôi, đăng ký tại quầy | viethung12062005 | 4 | W6 |
+| IAM-01 | Keycloak trên cụm (ADR-0017): chart, GitOps app, realm shp as code | viethung12062005 | 4 | W7 |
+| IAM-03 | Theme Keycloak vi/en: đăng nhập, quên mật khẩu | viethung12062005 | 3 | W7 |
+| IAM-06 | Keycloak an toàn: Argon2id, chính sách mật khẩu, khóa chống dò, console quản trị nội bộ, sao lưu | viethung12062005 | 4 | W7 |
+| IAM-08 | Trang đăng ký bằng SĐT hoặc email, điều khoản sử dụng | viethung12062005 | 3 | W7 |
+| IAM-04 | Authenticator mã OTP (SPI Keycloak) gọi notification N8, N9 lúc đăng ký | viethung12062005 | 4 | W8 |
+| IAM-09 | OTP khi đổi SĐT/email, giới hạn theo SĐT và IP, bản giả nhà cung cấp cho dev, test | viethung12062005 | 4 | W8 |
 
 ## US-002
 ### Bệnh nhân xem và cập nhật hồ sơ của mình — Must
@@ -184,9 +187,9 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
 | CLN-01 | Bootstrap MongoDB clinical: collections, $jsonSchema validator, mọi index theo thiết kế | viethung12062005 | 4 | W4 |
+| CLN-06 | API đọc/sửa/lịch sử Patient (C4, C5, C7) với quy tắc trường cho bệnh nhân | viethung12062005 | 4 | W5 |
 | CLN-26 | Chạy bộ test ma trận phân quyền cho mọi endpoint clinical | viethung12062005 | 4 | W6 |
-| CLN-06 | API đọc/sửa/lịch sử Patient (C4, C5, C7) với quy tắc trường cho bệnh nhân | viethung12062005 | 4 | W7 |
-| WEB-27 | Màn hình hồ sơ: đăng ký, xem/sửa hồ sơ của tôi, đăng ký tại quầy | viethung12062005 | 4 | W8 |
+| WEB-27 | Màn hình hồ sơ: đăng ký, xem/sửa hồ sơ của tôi, đăng ký tại quầy | viethung12062005 | 4 | W6 |
 
 ## US-003
 ### Điều dưỡng đăng ký bệnh nhân tại quầy — Must
@@ -205,8 +208,8 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
 | CLN-04 | Phát hiện trùng hồ sơ theo SĐT + ngày sinh | viethung12062005 | 2 | W5 |
-| CLN-07 | API Nurse tạo hồ sơ (C3) + forceCreate có lý do và audit | viethung12062005 | 3 | W7 |
-| WEB-27 | Màn hình hồ sơ: đăng ký, xem/sửa hồ sơ của tôi, đăng ký tại quầy | viethung12062005 | 4 | W8 |
+| CLN-07 | API Nurse tạo hồ sơ (C3) + forceCreate có lý do và audit | viethung12062005 | 3 | W5 |
+| WEB-27 | Màn hình hồ sơ: đăng ký, xem/sửa hồ sơ của tôi, đăng ký tại quầy | viethung12062005 | 4 | W6 |
 
 ## US-004
 ### Điều dưỡng gộp hồ sơ trùng — Should
@@ -226,9 +229,9 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
 | NTF-11 | Consumer document-released, no-show-scored, patient-merged | viethung12062005 | 3 | W5 |
-| CLN-09 | API gộp hồ sơ (C8) + phát patient-merged | viethung12062005 | 4 | W8 |
-| SCH-26 | Consumer patient-merged: thay patientId trong dữ liệu scheduling (idempotent) | viethung12062005 | 2 | W8 |
-| DOC-10 | API nội bộ (D8, D9) + consumer patient-merged | viethung12062005 | 3 | W10 |
+| CLN-09 | API gộp hồ sơ (C8) + phát patient-merged | viethung12062005 | 4 | W6 |
+| SCH-26 | Consumer patient-merged: thay patientId trong dữ liệu scheduling (idempotent) | viethung12062005 | 2 | W6 |
+| DOC-10 | API nội bộ (D8, D9) + consumer patient-merged | viethung12062005 | 3 | W7 |
 
 ## US-075
 ### Điều dưỡng bổ sung số căn cước công dân khi bệnh nhân đến khám — Should
@@ -248,10 +251,10 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
-| CLN-30 | Trường CCCD qua C5 (chỉ Nurse): 12 số, khớp giới tính và năm sinh, bản ghi đồng ý, trả bản che, ?reveal có audit | viethung12062005 | 4 | W7 |
-| CLN-31 | Mã hóa AES-256-GCM (khóa Key Vault) + băm HMAC-SHA-256, chỉ mục unique partial, gợi ý gộp khi trùng | viethung12062005 | 4 | W8 |
-| CLN-32 | Test không rò CCCD: log, sự kiện, tìm kiếm, tin nhắn, văn bản gửi AI | viethung12062005 | 3 | W9 |
-| WEB-28 | Hộp Bổ sung CCCD ở hàng đợi và check-in: ô nhập, ô đồng ý, hiện số có xác nhận | viethung12062005 | 3 | W9 |
+| CLN-30 | Trường CCCD qua C5 (chỉ Nurse): 12 số, khớp giới tính và năm sinh, bản ghi đồng ý, trả bản che, ?reveal có audit | viethung12062005 | 4 | W6 |
+| CLN-31 | Mã hóa AES-256-GCM (khóa Key Vault) + băm HMAC-SHA-256, chỉ mục unique partial, gợi ý gộp khi trùng | viethung12062005 | 4 | W7 |
+| WEB-28 | Hộp Bổ sung CCCD ở hàng đợi và check-in: ô nhập, ô đồng ý, hiện số có xác nhận | viethung12062005 | 3 | W7 |
+| CLN-32 | Test không rò CCCD: log, sự kiện, tìm kiếm, tin nhắn, văn bản gửi AI | viethung12062005 | 3 | W8 |
 
 ## US-076
 ### Cha mẹ tạo và quản lý hồ sơ cho con dưới 16 tuổi — Should
@@ -273,9 +276,9 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 |---|---|---|---|---|
 | SHR-30 | Authz: điều kiện linked, linked-records, guardian; onBehalfOf trong audit; sinh test từ ma trận cho hồ sơ liên kết | viethung12062005 | 3 | W3 |
 | CLN-33 | profile_links: mô hình liên kết (guardian, proxy, phạm vi, hết hạn), linkedProfiles trong resolver nội bộ và /me | viethung12062005 | 4 | W4 |
-| CLN-34 | API C22, C23: danh sách hồ sơ và tạo hồ sơ dưới 16 tuổi (tối đa 10, chống trùng, cam đoan) | viethung12062005 | 4 | W7 |
-| CLN-37 | Test phân quyền và chống dò hồ sơ liên kết: linked, guardian, phạm vi, hết hạn, thu hồi ≤ 60 giây | viethung12062005 | 3 | W9 |
-| WEB-35 | Màn hình Hồ sơ người thân: danh sách, thêm con, thêm người thân, thu hồi; chọn người đi khám khi đặt lịch | viethung12062005 | 4 | W9 |
+| CLN-34 | API C22, C23: danh sách hồ sơ và tạo hồ sơ dưới 16 tuổi (tối đa 10, chống trùng, cam đoan) | viethung12062005 | 4 | W6 |
+| WEB-35 | Màn hình Hồ sơ người thân: danh sách, thêm con, thêm người thân, thu hồi; chọn người đi khám khi đặt lịch | viethung12062005 | 4 | W7 |
+| CLN-37 | Test phân quyền và chống dò hồ sơ liên kết: linked, guardian, phạm vi, hết hạn, thu hồi ≤ 60 giây | viethung12062005 | 3 | W8 |
 
 ## US-077
 ### Người dùng liên kết và thu hồi hồ sơ người thân trưởng thành — Should
@@ -299,9 +302,9 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 | SHR-30 | Authz: điều kiện linked, linked-records, guardian; onBehalfOf trong audit; sinh test từ ma trận cho hồ sơ liên kết | viethung12062005 | 3 | W3 |
 | CLN-33 | profile_links: mô hình liên kết (guardian, proxy, phạm vi, hết hạn), linkedProfiles trong resolver nội bộ và /me | viethung12062005 | 4 | W4 |
 | CLN-35 | API C24, C25: liên kết người thân trưởng thành bằng OTP, phạm vi, hết hạn 12 tháng và nhắc gia hạn | viethung12062005 | 4 | W7 |
-| CLN-38 | API C26, C29: thu hồi liên kết (hiệu lực ≤ 60 giây, thông báo) và ghi ủy quyền tại quầy | viethung12062005 | 3 | W7 |
-| CLN-37 | Test phân quyền và chống dò hồ sơ liên kết: linked, guardian, phạm vi, hết hạn, thu hồi ≤ 60 giây | viethung12062005 | 3 | W9 |
-| WEB-35 | Màn hình Hồ sơ người thân: danh sách, thêm con, thêm người thân, thu hồi; chọn người đi khám khi đặt lịch | viethung12062005 | 4 | W9 |
+| WEB-35 | Màn hình Hồ sơ người thân: danh sách, thêm con, thêm người thân, thu hồi; chọn người đi khám khi đặt lịch | viethung12062005 | 4 | W7 |
+| CLN-37 | Test phân quyền và chống dò hồ sơ liên kết: linked, guardian, phạm vi, hết hạn, thu hồi ≤ 60 giây | viethung12062005 | 3 | W8 |
+| CLN-38 | API C26, C29: thu hồi liên kết (hiệu lực ≤ 60 giây, thông báo) và ghi ủy quyền tại quầy | viethung12062005 | 3 | W8 |
 
 ## US-078
 ### Bệnh nhân cũ tự nhận hồ sơ đã có tại bệnh viện — Must
@@ -323,8 +326,8 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 |---|---|---|---|---|
 | CLN-33 | profile_links: mô hình liên kết (guardian, proxy, phạm vi, hết hạn), linkedProfiles trong resolver nội bộ và /me | viethung12062005 | 4 | W4 |
 | CLN-36 | API C27, C28: tự nhận hồ sơ (khớp tên, ngày sinh, băm SĐT), phản hồi trung lập, giới hạn, báo tới số trong hồ sơ | viethung12062005 | 4 | W6 |
-| CLN-37 | Test phân quyền và chống dò hồ sơ liên kết: linked, guardian, phạm vi, hết hạn, thu hồi ≤ 60 giây | viethung12062005 | 3 | W9 |
-| WEB-36 | Màn hình Nhận hồ sơ đã có: form, nhập OTP, Gửi bằng SMS sau 30 giây, thông điệp trung lập | viethung12062005 | 3 | W9 |
+| WEB-36 | Màn hình Nhận hồ sơ đã có: form, nhập OTP, Gửi bằng SMS sau 30 giây, thông điệp trung lập | viethung12062005 | 3 | W7 |
+| CLN-37 | Test phân quyền và chống dò hồ sơ liên kết: linked, guardian, phạm vi, hết hạn, thu hồi ≤ 60 giây | viethung12062005 | 3 | W8 |
 
 ## US-079
 ### Mã OTP gửi qua Zalo trước, SMS sau — Must
@@ -344,8 +347,8 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
 | NTF-16 | Dịch vụ OTP (N8, N9): otp_challenges (băm, TTL 5 phút), dùng một lần, giới hạn theo số và IP, khóa 15 phút | viethung12062005 | 4 | W5 |
-| NTF-17 | Adapter Zalo (tin xác thực) và tự chuyển SMS cùng mã khi lỗi hoặc quá 30 giây; metric tỉ lệ rơi xuống SMS và ngân sách | viethung12062005 | 4 | W5 |
-| NTF-18 | Test OTP: hết hạn, dùng lại, sai 5 lần, giới hạn theo số, rơi xuống SMS, không log mã | viethung12062005 | 3 | W5 |
+| NTF-17 | Adapter Zalo (tin xác thực) và tự chuyển SMS cùng mã khi lỗi hoặc quá 30 giây; metric tỉ lệ rơi xuống SMS và ngân sách | viethung12062005 | 4 | W6 |
+| NTF-18 | Test OTP: hết hạn, dùng lại, sai 5 lần, giới hạn theo số, rơi xuống SMS, không log mã | viethung12062005 | 3 | W6 |
 
 ## US-005
 ### Bệnh nhân chọn kênh và thiết bị nhận thông báo — Should
@@ -426,8 +429,10 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 | LOC-02 | Keycloak realm local | viethung12062005 | 3 | W2 |
 | SHR-20 | JWT bearer từ Keycloak (OIDC chuẩn): map claim roles, kiểm amr=mfa với nhân viên | viethung12062005 | 3 | W2 |
 | IAC-16 | Hạ tầng cho Keycloak (ADR-0017) | viethung12062005 | 4 | W6 |
-| IAM-01 | Keycloak trên cụm (ADR-0017) | viethung12062005 | 8 | W7 |
-| IAM-03 | Giao diện đăng nhập, đăng ký, quên mật khẩu tiếng Việt | viethung12062005 | 6 | W7 |
+| IAM-01 | Keycloak trên cụm (ADR-0017): chart, GitOps app, realm shp as code | viethung12062005 | 4 | W7 |
+| IAM-03 | Theme Keycloak vi/en: đăng nhập, quên mật khẩu | viethung12062005 | 3 | W7 |
+| IAM-06 | Keycloak an toàn: Argon2id, chính sách mật khẩu, khóa chống dò, console quản trị nội bộ, sao lưu | viethung12062005 | 4 | W7 |
+| IAM-08 | Trang đăng ký bằng SĐT hoặc email, điều khoản sử dụng | viethung12062005 | 3 | W7 |
 | IAM-05 | Sự kiện danh tính về audit | viethung12062005 | 4 | W8 |
 
 ## US-009
@@ -447,12 +452,12 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
-| SCH-01 | Migration V001: schedule, schedule_template, slot (+ extension, exclusion constraint) | viethung12062005 | 2 | W5 |
-| SCH-03 | Schedule repository: tạo/đọc/tìm/sửa với version CAS và history | viethung12062005 | 4 | W6 |
-| SCH-04 | API Schedule (S1-S4) + kiểm tra Practitioner/chuyên khoa qua interface (bản giả) + quy tắc authz | viethung12062005 | 4 | W6 |
-| SCH-33 | Nối client thật tới clinical (roles của Practitioner) thay cho bản giả trong SCH-04 | viethung12062005 | 2 | W7 |
-| WEB-06 | Màn hình quản lý lịch bác sĩ: Schedule và mẫu tuần | viethung12062005 | 4 | W7 |
-| SCH-29 | Chạy bộ test ma trận phân quyền cho mọi endpoint scheduling | viethung12062005 | 4 | W9 |
+| SCH-01 | Migration V001: schedule, schedule_template, slot (+ extension, exclusion constraint) | viethung12062005 | 2 | W4 |
+| SCH-03 | Schedule repository: tạo/đọc/tìm/sửa với version CAS và history | viethung12062005 | 4 | W4 |
+| SCH-04 | API Schedule (S1-S4) + kiểm tra Practitioner/chuyên khoa qua interface (bản giả) + quy tắc authz | viethung12062005 | 4 | W4 |
+| SCH-33 | Nối client thật tới clinical (roles của Practitioner) thay cho bản giả trong SCH-04 | viethung12062005 | 2 | W5 |
+| WEB-06 | Màn hình quản lý lịch bác sĩ: Schedule và mẫu tuần | viethung12062005 | 4 | W5 |
+| SCH-29 | Chạy bộ test ma trận phân quyền cho mọi endpoint scheduling | viethung12062005 | 4 | W7 |
 
 ## US-010
 ### Điều dưỡng đặt mẫu lịch tuần — Must
@@ -470,8 +475,8 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
-| SCH-05 | Template repository + API S5, S6 với validate (chia hết, không chồng giờ) | viethung12062005 | 4 | W6 |
-| WEB-06 | Màn hình quản lý lịch bác sĩ: Schedule và mẫu tuần | viethung12062005 | 4 | W7 |
+| SCH-05 | Template repository + API S5, S6 với validate (chia hết, không chồng giờ) | viethung12062005 | 4 | W4 |
+| WEB-06 | Màn hình quản lý lịch bác sĩ: Schedule và mẫu tuần | viethung12062005 | 4 | W5 |
 
 ## US-011
 ### Hệ thống sinh slot từ mẫu tuần — Must
@@ -491,11 +496,11 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
-| SCH-01 | Migration V001: schedule, schedule_template, slot (+ extension, exclusion constraint) | viethung12062005 | 2 | W5 |
-| SCH-06 | Bộ sinh slot: múi giờ Asia/Ho_Chi_Minh, ON CONFLICT DO NOTHING | viethung12062005 | 4 | W6 |
-| SCH-07 | API slots:generate (S7) + giới hạn ngày | viethung12062005 | 2 | W6 |
-| SCH-08 | Job sinh slot hằng ngày 01:00 (một replica chạy nhờ advisory lock) | viethung12062005 | 2 | W7 |
-| WEB-07 | Lịch slot dạng tuần: sinh slot, chặn/bỏ chặn; bác sĩ xem lịch của mình | viethung12062005 | 4 | W9 |
+| SCH-01 | Migration V001: schedule, schedule_template, slot (+ extension, exclusion constraint) | viethung12062005 | 2 | W4 |
+| SCH-06 | Bộ sinh slot: múi giờ Asia/Ho_Chi_Minh, ON CONFLICT DO NOTHING | viethung12062005 | 4 | W4 |
+| SCH-07 | API slots:generate (S7) + giới hạn ngày | viethung12062005 | 2 | W4 |
+| SCH-08 | Job sinh slot hằng ngày 01:00 (một replica chạy nhờ advisory lock) | viethung12062005 | 2 | W4 |
+| WEB-07 | Lịch slot dạng tuần: sinh slot, chặn/bỏ chặn; bác sĩ xem lịch của mình | viethung12062005 | 4 | W7 |
 
 ## US-012
 ### Điều dưỡng chặn/bỏ chặn slot — Must
@@ -514,9 +519,9 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
-| SCH-11 | API block/unblock slot (S9, S10) | viethung12062005 | 3 | W7 |
-| SCH-29 | Chạy bộ test ma trận phân quyền cho mọi endpoint scheduling | viethung12062005 | 4 | W9 |
-| WEB-07 | Lịch slot dạng tuần: sinh slot, chặn/bỏ chặn; bác sĩ xem lịch của mình | viethung12062005 | 4 | W9 |
+| SCH-11 | API block/unblock slot (S9, S10) | viethung12062005 | 3 | W5 |
+| SCH-29 | Chạy bộ test ma trận phân quyền cho mọi endpoint scheduling | viethung12062005 | 4 | W7 |
+| WEB-07 | Lịch slot dạng tuần: sinh slot, chặn/bỏ chặn; bác sĩ xem lịch của mình | viethung12062005 | 4 | W7 |
 
 ## US-013
 ### Bác sĩ xem lịch của mình — Must
@@ -535,9 +540,9 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
-| SCH-04 | API Schedule (S1-S4) + kiểm tra Practitioner/chuyên khoa qua interface (bản giả) + quy tắc authz | viethung12062005 | 4 | W6 |
-| SCH-17 | Đọc/tìm lịch hẹn (S12, S13): ép bộ lọc theo vai trò, tối đa 92 ngày | viethung12062005 | 4 | W7 |
-| WEB-07 | Lịch slot dạng tuần: sinh slot, chặn/bỏ chặn; bác sĩ xem lịch của mình | viethung12062005 | 4 | W9 |
+| SCH-04 | API Schedule (S1-S4) + kiểm tra Practitioner/chuyên khoa qua interface (bản giả) + quy tắc authz | viethung12062005 | 4 | W4 |
+| SCH-17 | Đọc/tìm lịch hẹn (S12, S13): ép bộ lọc theo vai trò, tối đa 92 ngày | viethung12062005 | 4 | W5 |
+| WEB-07 | Lịch slot dạng tuần: sinh slot, chặn/bỏ chặn; bác sĩ xem lịch của mình | viethung12062005 | 4 | W7 |
 
 ## US-014
 ### Bệnh nhân tìm khung giờ trống — Must
@@ -556,11 +561,11 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
-| SCH-09 | Repository tìm slot với keyset pagination (specialty, practitioner, schedule, khoảng ngày) | viethung12062005 | 4 | W6 |
-| SCH-10 | API tìm slot (S8): ép status/start cho bệnh nhân, 400 khi thiếu bộ lọc hoặc > 31 ngày | viethung12062005 | 3 | W7 |
-| SCH-27 | Cache Redis cho tìm slot (TTL 5 giây) + invalidate theo event; Redis lỗi → đọc thẳng DB | viethung12062005 | 4 | W8 |
-| SCH-31 | EXPLAIN ANALYZE 4 truy vấn nóng trên dữ liệu cỡ năm 1 + chỉnh index nếu cần | viethung12062005 | 3 | W9 |
-| WEB-03 | Màn hình tìm slot trống: bộ lọc chuyên khoa/bác sĩ/ngày, danh sách phân trang | viethung12062005 | 4 | W9 |
+| SCH-09 | Repository tìm slot với keyset pagination (specialty, practitioner, schedule, khoảng ngày) | viethung12062005 | 4 | W4 |
+| SCH-10 | API tìm slot (S8): ép status/start cho bệnh nhân, 400 khi thiếu bộ lọc hoặc > 31 ngày | viethung12062005 | 3 | W5 |
+| SCH-27 | Cache Redis cho tìm slot (TTL 5 giây) + invalidate theo event; Redis lỗi → đọc thẳng DB | viethung12062005 | 4 | W6 |
+| SCH-31 | EXPLAIN ANALYZE 4 truy vấn nóng trên dữ liệu cỡ năm 1 + chỉnh index nếu cần | viethung12062005 | 3 | W7 |
+| WEB-03 | Màn hình tìm slot trống: bộ lọc chuyên khoa/bác sĩ/ngày, danh sách phân trang | viethung12062005 | 4 | W7 |
 
 ## US-015
 ### Bệnh nhân đặt lịch khám — Must
@@ -585,16 +590,16 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
 | SHR-28 | Idempotency-Key middleware cho PostgreSQL (claim, request hash, replay) | viethung12062005 | 4 | W3 |
-| SCH-02 | Migration V002: appointment, resource_history, outbox, idempotency_key, inbox | viethung12062005 | 2 | W5 |
-| SCH-12 | $book bước 1: claim Idempotency-Key, advisory lock theo bệnh nhân, kiểm BR-03 | viethung12062005 | 4 | W6 |
-| SCH-13 | $book bước 2: compare-and-set slot, BR-04, tạo appointment, history, outbox appointment-booked | viethung12062005 | 4 | W7 |
-| SCH-14 | API $book (S11): parse Parameters, kiểm patient=own, gợi ý 3 slot khi 409 | viethung12062005 | 4 | W7 |
-| SCH-15 | Test idempotency end-to-end: cùng key+body, cùng key khác body | viethung12062005 | 3 | W8 |
-| SCH-16 | Test đồng thời: 50 yêu cầu đặt một slot (Testcontainers) | viethung12062005 | 3 | W8 |
-| SCH-23 | Relay outbox: bổ sung ageBand từ clinical (cache 24 giờ, lỗi → unknown) | viethung12062005 | 3 | W8 |
-| SCH-28 | Job dọn dẹp: outbox đã phát >7 ngày, idempotency >24h, slot free quá khứ >90 ngày | viethung12062005 | 2 | W8 |
-| SCH-30 | Test hợp đồng cho event E1-E5 (producer sinh đúng schema) | viethung12062005 | 3 | W9 |
-| WEB-04 | Màn hình đặt lịch: xác nhận, xử lý 409 (gợi ý slot), 422 BR-03/BR-04, chống bấm đúp | viethung12062005 | 4 | W9 |
+| SCH-02 | Migration V002: appointment, resource_history, outbox, idempotency_key, inbox | viethung12062005 | 2 | W4 |
+| SCH-12 | $book bước 1: claim Idempotency-Key, advisory lock theo bệnh nhân, kiểm BR-03 | viethung12062005 | 4 | W5 |
+| SCH-13 | $book bước 2: compare-and-set slot, BR-04, tạo appointment, history, outbox appointment-booked | viethung12062005 | 4 | W5 |
+| SCH-14 | API $book (S11): parse Parameters, kiểm patient=own, gợi ý 3 slot khi 409 | viethung12062005 | 4 | W5 |
+| SCH-15 | Test idempotency end-to-end: cùng key+body, cùng key khác body | viethung12062005 | 3 | W6 |
+| SCH-16 | Test đồng thời: 50 yêu cầu đặt một slot (Testcontainers) | viethung12062005 | 3 | W6 |
+| SCH-23 | Relay outbox: bổ sung ageBand từ clinical (cache 24 giờ, lỗi → unknown) | viethung12062005 | 3 | W6 |
+| SCH-28 | Job dọn dẹp: outbox đã phát >7 ngày, idempotency >24h, slot free quá khứ >90 ngày | viethung12062005 | 2 | W6 |
+| SCH-30 | Test hợp đồng cho event E1-E5 (producer sinh đúng schema) | viethung12062005 | 3 | W7 |
+| WEB-04 | Màn hình đặt lịch: xác nhận, xử lý 409 (gợi ý slot), 422 BR-03/BR-04, chống bấm đúp | viethung12062005 | 4 | W7 |
 
 ## US-016
 ### Bệnh nhân hủy lịch khám — Must
@@ -614,9 +619,9 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
-| SCH-18 | API $cancel (S14): BR-02, trả slot về free, outbox appointment-cancelled | viethung12062005 | 4 | W8 |
-| SCH-29 | Chạy bộ test ma trận phân quyền cho mọi endpoint scheduling | viethung12062005 | 4 | W9 |
-| WEB-05 | Màn hình lịch hẹn của tôi: xem, hủy (cảnh báo <2h), đổi lịch | viethung12062005 | 4 | W9 |
+| SCH-18 | API $cancel (S14): BR-02, trả slot về free, outbox appointment-cancelled | viethung12062005 | 4 | W6 |
+| SCH-29 | Chạy bộ test ma trận phân quyền cho mọi endpoint scheduling | viethung12062005 | 4 | W7 |
+| WEB-05 | Màn hình lịch hẹn của tôi: xem, hủy (cảnh báo <2h), đổi lịch | viethung12062005 | 4 | W7 |
 
 ## US-017
 ### Bệnh nhân đổi lịch khám — Should
@@ -635,9 +640,9 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
-| SCH-19 | API $reschedule (S15) nguyên tử: đặt mới + hủy cũ trong một transaction | viethung12062005 | 4 | W9 |
-| SCH-29 | Chạy bộ test ma trận phân quyền cho mọi endpoint scheduling | viethung12062005 | 4 | W9 |
-| WEB-05 | Màn hình lịch hẹn của tôi: xem, hủy (cảnh báo <2h), đổi lịch | viethung12062005 | 4 | W9 |
+| SCH-19 | API $reschedule (S15) nguyên tử: đặt mới + hủy cũ trong một transaction | viethung12062005 | 4 | W7 |
+| SCH-29 | Chạy bộ test ma trận phân quyền cho mọi endpoint scheduling | viethung12062005 | 4 | W7 |
+| WEB-05 | Màn hình lịch hẹn của tôi: xem, hủy (cảnh báo <2h), đổi lịch | viethung12062005 | 4 | W7 |
 
 ## US-018
 ### Bệnh nhân xem lịch hẹn của mình — Must
@@ -655,8 +660,8 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
-| SCH-17 | Đọc/tìm lịch hẹn (S12, S13): ép bộ lọc theo vai trò, tối đa 92 ngày | viethung12062005 | 4 | W7 |
-| WEB-05 | Màn hình lịch hẹn của tôi: xem, hủy (cảnh báo <2h), đổi lịch | viethung12062005 | 4 | W9 |
+| SCH-17 | Đọc/tìm lịch hẹn (S12, S13): ép bộ lọc theo vai trò, tối đa 92 ngày | viethung12062005 | 4 | W5 |
+| WEB-05 | Màn hình lịch hẹn của tôi: xem, hủy (cảnh báo <2h), đổi lịch | viethung12062005 | 4 | W7 |
 
 ## US-019
 ### Điều dưỡng đặt/hủy/đổi lịch hộ bệnh nhân — Must
@@ -676,11 +681,11 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
-| SCH-17 | Đọc/tìm lịch hẹn (S12, S13): ép bộ lọc theo vai trò, tối đa 92 ngày | viethung12062005 | 4 | W7 |
-| SCH-21 | API _history cho Appointment (S17) | viethung12062005 | 2 | W7 |
-| SCH-18 | API $cancel (S14): BR-02, trả slot về free, outbox appointment-cancelled | viethung12062005 | 4 | W8 |
-| SCH-19 | API $reschedule (S15) nguyên tử: đặt mới + hủy cũ trong một transaction | viethung12062005 | 4 | W9 |
-| WEB-08 | Màn hình quầy: đặt hộ, hủy/đổi hộ, check-in | viethung12062005 | 4 | W10 |
+| SCH-21 | API _history cho Appointment (S17) | viethung12062005 | 2 | W4 |
+| SCH-17 | Đọc/tìm lịch hẹn (S12, S13): ép bộ lọc theo vai trò, tối đa 92 ngày | viethung12062005 | 4 | W5 |
+| SCH-18 | API $cancel (S14): BR-02, trả slot về free, outbox appointment-cancelled | viethung12062005 | 4 | W6 |
+| SCH-19 | API $reschedule (S15) nguyên tử: đặt mới + hủy cũ trong một transaction | viethung12062005 | 4 | W7 |
+| WEB-08 | Màn hình quầy: đặt hộ, hủy/đổi hộ, check-in | viethung12062005 | 4 | W8 |
 
 ## US-020
 ### Hệ thống đánh dấu bệnh nhân không đến — Must
@@ -698,7 +703,7 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
-| SCH-24 | Job no-show mỗi 5 phút (SKIP LOCKED) + event status-changed | viethung12062005 | 3 | W8 |
+| SCH-24 | Job no-show mỗi 5 phút (SKIP LOCKED) + event status-changed | viethung12062005 | 3 | W6 |
 
 ## US-021
 ### Điều dưỡng check-in bệnh nhân — Must
@@ -717,8 +722,8 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
-| SCH-20 | API $check-in (S16): cửa sổ -60/+30 phút, chỉ Nurse, outbox appointment-checked-in | viethung12062005 | 3 | W8 |
-| WEB-08 | Màn hình quầy: đặt hộ, hủy/đổi hộ, check-in | viethung12062005 | 4 | W10 |
+| SCH-20 | API $check-in (S16): cửa sổ -60/+30 phút, chỉ Nurse, outbox appointment-checked-in | viethung12062005 | 3 | W6 |
+| WEB-08 | Màn hình quầy: đặt hộ, hủy/đổi hộ, check-in | viethung12062005 | 4 | W8 |
 
 ## US-022
 ### Lịch hẹn chuyển sang hoàn thành khi khám xong — Must
@@ -736,8 +741,8 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
-| SCH-22 | API nội bộ đọc lịch hẹn (S18) với service token | viethung12062005 | 2 | W7 |
-| SCH-25 | Consumer encounter-finished → Appointment fulfilled (inbox, bỏ qua event cũ) | viethung12062005 | 3 | W8 |
+| SCH-22 | API nội bộ đọc lịch hẹn (S18) với service token | viethung12062005 | 2 | W5 |
+| SCH-25 | Consumer encounter-finished → Appointment fulfilled (inbox, bỏ qua event cũ) | viethung12062005 | 3 | W6 |
 
 ## US-023
 ### Lần khám được tạo tự động khi check-in — Must
@@ -777,7 +782,7 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 |---|---|---|---|---|
 | CLN-15 | API Encounter: $start, đọc, tìm, sửa ghi chú (C11-C13), chặn sửa khi finished | viethung12062005 | 4 | W4 |
 | CLN-26 | Chạy bộ test ma trận phân quyền cho mọi endpoint clinical | viethung12062005 | 4 | W6 |
-| WEB-22 | Form lần khám: bắt đầu, lý do, bệnh sử, sinh hiệu (Nurse) | viethung12062005 | 4 | W10 |
+| WEB-22 | Form lần khám: bắt đầu, lý do, bệnh sử, sinh hiệu (Nurse) | viethung12062005 | 4 | W8 |
 
 ## US-025
 ### Điều dưỡng ghi sinh hiệu — Must
@@ -798,7 +803,7 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 |---|---|---|---|---|
 | CLN-16 | Validator Observation: LOINC, đơn vị UCUM, khoảng hợp lý, tính interpretation | viethung12062005 | 4 | W3 |
 | CLN-17 | API Observation (C16): ghi/đọc/tìm, ràng buộc Encounter và quyền | viethung12062005 | 3 | W4 |
-| WEB-22 | Form lần khám: bắt đầu, lý do, bệnh sử, sinh hiệu (Nurse) | viethung12062005 | 4 | W10 |
+| WEB-22 | Form lần khám: bắt đầu, lý do, bệnh sử, sinh hiệu (Nurse) | viethung12062005 | 4 | W8 |
 
 ## US-026
 ### Bác sĩ ghi chẩn đoán — Must
@@ -820,7 +825,7 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 |---|---|---|---|---|
 | CLN-18 | API Condition (C17) + bảng ICD-10 + quy tắc recorder phải có Care | viethung12062005 | 4 | W4 |
 | CLN-26 | Chạy bộ test ma trận phân quyền cho mọi endpoint clinical | viethung12062005 | 4 | W6 |
-| WEB-23 | Form chẩn đoán/dị ứng, kết thúc lần khám, bổ sung addendum | viethung12062005 | 4 | W11 |
+| WEB-23 | Form chẩn đoán/dị ứng, kết thúc lần khám, bổ sung addendum | viethung12062005 | 4 | W8 |
 
 ## US-027
 ### Bác sĩ ghi dị ứng và bệnh nền — Should
@@ -839,7 +844,7 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
 | CLN-19 | API AllergyIntolerance (C18) | viethung12062005 | 2 | W5 |
-| WEB-23 | Form chẩn đoán/dị ứng, kết thúc lần khám, bổ sung addendum | viethung12062005 | 4 | W11 |
+| WEB-23 | Form chẩn đoán/dị ứng, kết thúc lần khám, bổ sung addendum | viethung12062005 | 4 | W8 |
 
 ## US-028
 ### Bác sĩ kết thúc lần khám — Must
@@ -858,7 +863,7 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
 | CLN-20 | API $finish (C14) + phát encounter-finished | viethung12062005 | 3 | W4 |
-| WEB-23 | Form chẩn đoán/dị ứng, kết thúc lần khám, bổ sung addendum | viethung12062005 | 4 | W11 |
+| WEB-23 | Form chẩn đoán/dị ứng, kết thúc lần khám, bổ sung addendum | viethung12062005 | 4 | W8 |
 
 ## US-029
 ### Bác sĩ bổ sung ghi chú sau khi kết thúc — Must
@@ -878,7 +883,7 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 |---|---|---|---|---|
 | CLN-21 | API $addendum (C15) | viethung12062005 | 2 | W4 |
 | CLN-25 | Dựng dữ liệu ICD-10 và LOINC vào bảng tra cứu khi khởi động | viethung12062005 | 2 | W4 |
-| WEB-23 | Form chẩn đoán/dị ứng, kết thúc lần khám, bổ sung addendum | viethung12062005 | 4 | W11 |
+| WEB-23 | Form chẩn đoán/dị ứng, kết thúc lần khám, bổ sung addendum | viethung12062005 | 4 | W8 |
 
 ## US-030
 ### Bệnh nhân xem kết quả khám của mình — Should
@@ -916,10 +921,10 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
+| CLN-08 | API tìm bệnh nhân POST _search (C6): tên không dấu, SĐT, MRN, ngày sinh, rút gọn kết quả | viethung12062005 | 4 | W5 |
 | CLN-26 | Chạy bộ test ma trận phân quyền cho mọi endpoint clinical | viethung12062005 | 4 | W6 |
-| CLN-08 | API tìm bệnh nhân POST _search (C6): tên không dấu, SĐT, MRN, ngày sinh, rút gọn kết quả | viethung12062005 | 4 | W7 |
+| WEB-20 | Màn hình tìm bệnh nhân (POST _search): tên không dấu, SĐT, MRN | viethung12062005 | 4 | W6 |
 | IAM-05 | Sự kiện danh tính về audit | viethung12062005 | 4 | W8 |
-| WEB-20 | Màn hình tìm bệnh nhân (POST _search): tên không dấu, SĐT, MRN | viethung12062005 | 4 | W8 |
 
 ## US-032
 ### Bác sĩ xem timeline bệnh nhân — Must
@@ -938,10 +943,10 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
-| CLN-23 | API timeline (C19): 4 truy vấn song song + document client có timeout 300 ms, partial | viethung12062005 | 4 | W10 |
-| CLN-28 | Tối ưu timeline: đo p95, index, projection để đạt ≤ 500 ms | viethung12062005 | 4 | W10 |
-| DOC-10 | API nội bộ (D8, D9) + consumer patient-merged | viethung12062005 | 3 | W10 |
-| WEB-21 | Màn hình timeline bệnh nhân: lọc loại/khoảng, phân trang, hiển thị partial | viethung12062005 | 4 | W10 |
+| CLN-23 | API timeline (C19): 4 truy vấn song song + document client có timeout 300 ms, partial | viethung12062005 | 4 | W7 |
+| CLN-28 | Tối ưu timeline: đo p95, index, projection để đạt ≤ 500 ms | viethung12062005 | 4 | W7 |
+| DOC-10 | API nội bộ (D8, D9) + consumer patient-merged | viethung12062005 | 3 | W7 |
+| WEB-21 | Màn hình timeline bệnh nhân: lọc loại/khoảng, phân trang, hiển thị partial | viethung12062005 | 4 | W8 |
 
 ## US-033
 ### Hệ thống duy trì quan hệ điều trị — Must
@@ -983,7 +988,7 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 |---|---|---|---|---|
 | CLN-24 | API break-glass (C20): phiên 60 phút TTL, lý do 20-500 ký tự, audit ETREAT, chỉ đọc | viethung12062005 | 4 | W5 |
 | CLN-26 | Chạy bộ test ma trận phân quyền cho mọi endpoint clinical | viethung12062005 | 4 | W6 |
-| WEB-24 | Luồng break-glass: hộp thoại lý do, banner đếm ngược 60 phút | viethung12062005 | 2 | W9 |
+| WEB-24 | Luồng break-glass: hộp thoại lý do, banner đếm ngược 60 phút | viethung12062005 | 2 | W6 |
 
 ## US-035
 ### Nhân viên tải tài liệu lâm sàng lên — Must
@@ -1003,14 +1008,14 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
-| SHR-12 | Idempotency-Key cho MongoDB (document service) | viethung12062005 | 2 | W2 |
+| SHR-12 | Idempotency-Key cho MongoDB (document service) | viethung12062005 | 2 | W4 |
 | DOC-01 | Bootstrap MongoDB document: collections, validator, index, TTL upload_sessions | viethung12062005 | 2 | W5 |
 | DOC-02 | IBlobStore trên Azure Blob SDK (một code cho local Azurite và cloud); chọn cách ký SAS qua cấu hình (user delegation trên cloud, account key trên Azurite); SAS ghi 10 phút/đọc 5 phút | viethung12062005 | 4 | W6 |
-| DOC-03 | API xin upload (D1): kiểm loại, kích thước, Care, Idempotency-Key | viethung12062005 | 4 | W7 |
-| DOC-04 | API complete (D2): kiểm tồn tại, size, SHA-256, magic bytes | viethung12062005 | 4 | W8 |
-| DOC-11 | Job dọn blob mồ côi và pending-upload > 24 giờ | viethung12062005 | 2 | W8 |
-| DOC-12 | Test ma trận phân quyền và hợp đồng event cho document | viethung12062005 | 4 | W10 |
-| WEB-25 | Màn hình tài liệu: upload trực tiếp bằng SAS, xem bằng link 5 phút, phát hành | viethung12062005 | 4 | W11 |
+| DOC-03 | API xin upload (D1): kiểm loại, kích thước, Care, Idempotency-Key | viethung12062005 | 4 | W6 |
+| DOC-04 | API complete (D2): kiểm tồn tại, size, SHA-256, magic bytes | viethung12062005 | 4 | W7 |
+| DOC-11 | Job dọn blob mồ côi và pending-upload > 24 giờ | viethung12062005 | 2 | W7 |
+| DOC-12 | Test ma trận phân quyền và hợp đồng event cho document | viethung12062005 | 4 | W8 |
+| WEB-25 | Màn hình tài liệu: upload trực tiếp bằng SAS, xem bằng link 5 phút, phát hành | viethung12062005 | 4 | W8 |
 
 ## US-036
 ### Hệ thống quét mã độc tài liệu — Must
@@ -1030,7 +1035,7 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
 | IAC-18 | Module Defender for Storage + Event Grid → queue cho kết quả quét | viethung12062005 | 3 | W7 |
-| DOC-05 | Xử lý kết quả quét: sạch → available + phát document-uploaded; nhiễm → quarantine | viethung12062005 | 4 | W9 |
+| DOC-05 | Xử lý kết quả quét: sạch → available + phát document-uploaded; nhiễm → quarantine | viethung12062005 | 4 | W8 |
 
 ## US-037
 ### Người có quyền tải tài liệu bằng link ngắn hạn — Must
@@ -1051,10 +1056,10 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
 | DOC-02 | IBlobStore trên Azure Blob SDK (một code cho local Azurite và cloud); chọn cách ký SAS qua cấu hình (user delegation trên cloud, account key trên Azurite); SAS ghi 10 phút/đọc 5 phút | viethung12062005 | 4 | W6 |
-| DOC-06 | API đọc/tìm metadata (D3, D4) với quy tắc bệnh nhân (đã phát hành) | viethung12062005 | 3 | W9 |
-| DOC-07 | API cấp link tải 5 phút (D5) + audit mỗi lần | viethung12062005 | 3 | W10 |
-| DOC-12 | Test ma trận phân quyền và hợp đồng event cho document | viethung12062005 | 4 | W10 |
-| WEB-25 | Màn hình tài liệu: upload trực tiếp bằng SAS, xem bằng link 5 phút, phát hành | viethung12062005 | 4 | W11 |
+| DOC-06 | API đọc/tìm metadata (D3, D4) với quy tắc bệnh nhân (đã phát hành) | viethung12062005 | 3 | W7 |
+| DOC-07 | API cấp link tải 5 phút (D5) + audit mỗi lần | viethung12062005 | 3 | W7 |
+| DOC-12 | Test ma trận phân quyền và hợp đồng event cho document | viethung12062005 | 4 | W8 |
+| WEB-25 | Màn hình tài liệu: upload trực tiếp bằng SAS, xem bằng link 5 phút, phát hành | viethung12062005 | 4 | W8 |
 
 ## US-038
 ### Bác sĩ phát hành tài liệu cho bệnh nhân — Must
@@ -1072,9 +1077,9 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
-| DOC-08 | API phát hành (D6) + phát document-released | viethung12062005 | 2 | W9 |
-| DOC-12 | Test ma trận phân quyền và hợp đồng event cho document | viethung12062005 | 4 | W10 |
-| WEB-25 | Màn hình tài liệu: upload trực tiếp bằng SAS, xem bằng link 5 phút, phát hành | viethung12062005 | 4 | W11 |
+| DOC-08 | API phát hành (D6) + phát document-released | viethung12062005 | 2 | W7 |
+| DOC-12 | Test ma trận phân quyền và hợp đồng event cho document | viethung12062005 | 4 | W8 |
+| WEB-25 | Màn hình tài liệu: upload trực tiếp bằng SAS, xem bằng link 5 phút, phát hành | viethung12062005 | 4 | W8 |
 
 ## US-039
 ### Bệnh nhân xem tài liệu đã phát hành — Must
@@ -1092,8 +1097,8 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
-| DOC-06 | API đọc/tìm metadata (D3, D4) với quy tắc bệnh nhân (đã phát hành) | viethung12062005 | 3 | W9 |
-| WEB-25 | Màn hình tài liệu: upload trực tiếp bằng SAS, xem bằng link 5 phút, phát hành | viethung12062005 | 4 | W11 |
+| DOC-06 | API đọc/tìm metadata (D3, D4) với quy tắc bệnh nhân (đã phát hành) | viethung12062005 | 3 | W7 |
+| WEB-25 | Màn hình tài liệu: upload trực tiếp bằng SAS, xem bằng link 5 phút, phát hành | viethung12062005 | 4 | W8 |
 
 ## US-040
 ### Bác sĩ đánh dấu tài liệu nhập nhầm — Could
@@ -1110,8 +1115,8 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
-| DOC-09 | API entered-in-error (D7) | viethung12062005 | 2 | W10 |
-| WEB-25 | Màn hình tài liệu: upload trực tiếp bằng SAS, xem bằng link 5 phút, phát hành | viethung12062005 | 4 | W11 |
+| DOC-09 | API entered-in-error (D7) | viethung12062005 | 2 | W7 |
+| WEB-25 | Màn hình tài liệu: upload trực tiếp bằng SAS, xem bằng link 5 phút, phát hành | viethung12062005 | 4 | W8 |
 
 ## US-041
 ### Bệnh nhân nhận xác nhận và nhắc lịch — Must
@@ -1232,9 +1237,9 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
+| ML-07 | Chấm điểm khi nhận E1: dựng đặc trưng, dự đoán, lưu prediction, phát no-show-scored qua outbox | viethung12062005 | 4 | W5 |
 | NTF-11 | Consumer document-released, no-show-scored, patient-merged | viethung12062005 | 3 | W5 |
-| ML-07 | Chấm điểm khi nhận E1: dựng đặc trưng, dự đoán, lưu prediction, phát no-show-scored qua outbox | viethung12062005 | 4 | W7 |
-| ML-12 | Test hợp đồng: consume E1/E5 và phát E10; ML lỗi không ảnh hưởng nhắc lịch | viethung12062005 | 2 | W7 |
+| ML-12 | Test hợp đồng: consume E1/E5 và phát E10; ML lỗi không ảnh hưởng nhắc lịch | viethung12062005 | 2 | W6 |
 
 ## US-047
 ### Mọi truy cập dữ liệu bệnh nhân đều được ghi audit — Must
@@ -1277,7 +1282,7 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 |---|---|---|---|---|
 | IAC-12 | Module storage | viethung12062005 | 4 | W5 |
 | AUD-02 | Ghi append blob NDJSON vào container WORM kèm chuỗi hash (prevHash, batchHash) | viethung12062005 | 4 | W6 |
-| AUD-08 | Test bất biến: sửa/xóa blob audit bị từ chối, chuỗi hash đứt bị phát hiện | viethung12062005 | 3 | W9 |
+| AUD-08 | Test bất biến: sửa/xóa blob audit bị từ chối, chuỗi hash đứt bị phát hiện | viethung12062005 | 3 | W7 |
 
 ## US-049
 ### DPO tra cứu ai đã xem hồ sơ — Must
@@ -1297,8 +1302,8 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
 | AUD-03 | Đẩy sang Log Analytics (Logs Ingestion) / Loki local | viethung12062005 | 4 | W5 |
-| AUD-04 | API tra cứu audit (A1): bộ lọc, khoảng ≤ 90 ngày, ẩn reason với Admin, audit việc tra cứu | viethung12062005 | 4 | W5 |
-| WEB-26 | Màn hình DPO: tra cứu audit, xuất CSV, xem xét break-glass | viethung12062005 | 4 | W8 |
+| AUD-04 | API tra cứu audit (A1): bộ lọc, khoảng ≤ 90 ngày, ẩn reason với Admin, audit việc tra cứu | viethung12062005 | 4 | W6 |
+| WEB-26 | Màn hình DPO: tra cứu audit, xuất CSV, xem xét break-glass | viethung12062005 | 4 | W7 |
 
 ## US-050
 ### DPO xuất báo cáo audit và kiểm tra toàn vẹn — Should
@@ -1316,9 +1321,9 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
-| AUD-05 | API export audit (A2, A3): job nền xuất CSV, link SAS 5 phút | viethung12062005 | 4 | W6 |
-| AUD-06 | Công cụ + API kiểm tra toàn vẹn chuỗi hash (A4) | viethung12062005 | 4 | W8 |
-| WEB-26 | Màn hình DPO: tra cứu audit, xuất CSV, xem xét break-glass | viethung12062005 | 4 | W8 |
+| AUD-05 | API export audit (A2, A3): job nền xuất CSV, link SAS 5 phút | viethung12062005 | 4 | W7 |
+| AUD-06 | Công cụ + API kiểm tra toàn vẹn chuỗi hash (A4) | viethung12062005 | 4 | W7 |
+| WEB-26 | Màn hình DPO: tra cứu audit, xuất CSV, xem xét break-glass | viethung12062005 | 4 | W7 |
 
 ## US-051
 ### DPO xem xét các lần break-glass — Should
@@ -1337,7 +1342,7 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
 | AUD-07 | Break-glass review (A5) + phát cảnh báo DPO ≤ 5 phút qua notification | viethung12062005 | 4 | W6 |
-| WEB-26 | Màn hình DPO: tra cứu audit, xuất CSV, xem xét break-glass | viethung12062005 | 4 | W8 |
+| WEB-26 | Màn hình DPO: tra cứu audit, xuất CSV, xem xét break-glass | viethung12062005 | 4 | W7 |
 
 ## US-052
 ### Quản trị viên quản lý kho tri thức — Must
@@ -1359,10 +1364,10 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 | AI-01 | Bootstrap MongoDB ai + script tạo index AI Search kb-chunks-v1 (và OpenSearch local) | viethung12062005 | 3 | W4 |
 | AI-02 | Parser tài liệu: PDF, DOCX, Markdown → văn bản có cấu trúc (mục, trang) | viethung12062005 | 3 | W4 |
 | AI-03 | Chunker: 600 token, overlap 80, tách theo tiêu đề mục | viethung12062005 | 4 | W4 |
-| AI-04 | Embedding bge-m3 local (Ollama, 1024 chiều) + upsert/xóa index; thay version không có khoảng trống | viethung12062005 | 4 | W5 |
+| AI-04 | Embedding bge-m3 local (Ollama, 1024 chiều) + upsert/xóa index; thay version không có khoảng trống | viethung12062005 | 4 | W4 |
 | AI-05 | API kho tri thức (AI9): tải lên, duyệt, thay file, gỡ; quyền Admin/Doctor khoa | viethung12062005 | 4 | W5 |
-| WEB-31 | Giao diện quản lý kho tri thức và xem chi phí AI (Admin) | viethung12062005 | 4 | W7 |
-| AI-32 | Test ma trận phân quyền và hợp đồng event cho ai-service | viethung12062005 | 4 | W11 |
+| WEB-31 | Giao diện quản lý kho tri thức và xem chi phí AI (Admin) | viethung12062005 | 4 | W8 |
+| AI-32 | Test ma trận phân quyền và hợp đồng event cho ai-service | viethung12062005 | 4 | W9 |
 
 ## US-053
 ### Bác sĩ/điều dưỡng hỏi trợ lý và nhận câu trả lời có trích dẫn — Must
@@ -1382,15 +1387,16 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
-| PY-02 | Client đổi token thay mặt người dùng (Keycloak, RFC 8693 token exchange) | viethung12062005 | 3 | W2 |
+| PY-02 | Client đổi token thay mặt người dùng (Keycloak, RFC 8693 token exchange) | viethung12062005 | 3 | W3 |
 | AI-06 | Truy xuất hybrid (RRF, rerank cross-encoder tùy chọn theo eval) + security trimming theo role/khoa; xuống cấp khi embedding/reranker lỗi | viethung12062005 | 4 | W5 |
 | AI-07 | Prompt template có version + lắp ngữ cảnh trong giới hạn token | viethung12062005 | 3 | W5 |
 | AI-08 | Sinh câu trả lời + kiểm tra trích dẫn khớp chunk + quy tắc answered=false | viethung12062005 | 4 | W5 |
 | AI-09 | API hỏi trợ lý (AI1) + SSE stream, event reset khi chuyển model | viethung12062005 | 4 | W6 |
-| WEB-30 | Giao diện trợ lý: hỏi, stream, hiển thị trích dẫn bấm được, chấm điểm | viethung12062005 | 4 | W6 |
-| IAM-02 | Tài khoản dịch vụ và token exchange | viethung12062005 | 6 | W7 |
-| WEB-31 | Giao diện quản lý kho tri thức và xem chi phí AI (Admin) | viethung12062005 | 4 | W7 |
-| AI-32 | Test ma trận phân quyền và hợp đồng event cho ai-service | viethung12062005 | 4 | W11 |
+| IAM-02 | Tài khoản dịch vụ: client credentials cho /internal theo từng service | viethung12062005 | 3 | W7 |
+| IAM-07 | Token exchange RFC 8693 cho ai (thay mặt người dùng) | viethung12062005 | 3 | W7 |
+| WEB-30 | Giao diện trợ lý: hỏi, stream, hiển thị trích dẫn bấm được, chấm điểm | viethung12062005 | 4 | W7 |
+| WEB-31 | Giao diện quản lý kho tri thức và xem chi phí AI (Admin) | viethung12062005 | 4 | W8 |
+| AI-32 | Test ma trận phân quyền và hợp đồng event cho ai-service | viethung12062005 | 4 | W9 |
 
 ## US-054
 ### Trợ lý kháng prompt injection — Must
@@ -1410,7 +1416,7 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 |---|---|---|---|---|
 | AI-10 | Guardrail đầu vào: độ dài, mẫu prompt injection, chặn có audit | viethung12062005 | 3 | W6 |
 | AI-11 | Guardrail đầu ra: schema, không có chẩn đoán/chỉ định tự đưa ra, quote khớp chunk | viethung12062005 | 3 | W6 |
-| AI-17 | Bộ tấn công prompt injection 50 mẫu (trong câu hỏi và trong tài liệu) + runner | viethung12062005 | 4 | W6 |
+| AI-17 | Bộ tấn công prompt injection 50 mẫu (trong câu hỏi và trong tài liệu) + runner | viethung12062005 | 4 | W7 |
 
 ## US-055
 ### Trợ lý vẫn hoạt động khi model lỗi — Must
@@ -1431,13 +1437,13 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
 | PY-06 | Bộ che PII (tên, SĐT, email, địa chỉ, mã định danh → token giả có bản đồ ngược) | viethung12062005 | 4 | W2 |
-| PY-07 | Giao diện LLM provider + adapter DeepSeek, Gemini, Ollama (OpenAI-compatible) + redact PII bắt buộc + provider giả cho test | viethung12062005 | 4 | W2 |
-| PY-08 | Router: chuỗi model theo tác vụ, timeout, chuyển model kế, kết quả cuối cùng khi hết chuỗi | viethung12062005 | 4 | W2 |
-| AI-13 | Theo dõi token/chi phí/fallback + API usage (AI10) + cảnh báo 80% ngân sách | viethung12062005 | 3 | W3 |
-| PY-09 | Circuit breaker + hạn mức token/ngày + metric theo model | viethung12062005 | 3 | W3 |
+| PY-07 | Giao diện LLM provider + adapter DeepSeek, Gemini, Ollama (OpenAI-compatible) + redact PII bắt buộc + provider giả cho test | viethung12062005 | 4 | W3 |
+| PY-08 | Router: chuỗi model theo tác vụ, timeout, chuyển model kế, kết quả cuối cùng khi hết chuỗi | viethung12062005 | 4 | W3 |
+| PY-09 | Circuit breaker + hạn mức token/ngày + metric theo model | viethung12062005 | 3 | W4 |
 | AI-09 | API hỏi trợ lý (AI1) + SSE stream, event reset khi chuyển model | viethung12062005 | 4 | W6 |
-| AI-18 | Chạy eval cho từng model trong chuỗi fallback và lập báo cáo so sánh | viethung12062005 | 3 | W7 |
+| AI-13 | Theo dõi token/chi phí/fallback + API usage (AI10) + cảnh báo 80% ngân sách | viethung12062005 | 3 | W6 |
 | IAC-19 | Node pool ai chạy Ollama (bge-m3, qwen2.5) + secret API key DeepSeek/Gemini trong Key Vault | viethung12062005 | 4 | W7 |
+| AI-18 | Chạy eval cho từng model trong chuỗi fallback và lập báo cáo so sánh | viethung12062005 | 3 | W8 |
 | AI-33 | Báo cáo token và chi phí theo tác vụ/model | viethung12062005 | 3 | W11 |
 
 ## US-056
@@ -1456,8 +1462,8 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
-| WEB-30 | Giao diện trợ lý: hỏi, stream, hiển thị trích dẫn bấm được, chấm điểm | viethung12062005 | 4 | W6 |
-| AI-12 | Lưu hội thoại/tin nhắn (TTL 30 ngày) + API feedback và lịch sử (AI2, AI3) | viethung12062005 | 3 | W7 |
+| AI-12 | Lưu hội thoại/tin nhắn (TTL 30 ngày) + API feedback và lịch sử (AI2, AI3) | viethung12062005 | 3 | W6 |
+| WEB-30 | Giao diện trợ lý: hỏi, stream, hiển thị trích dẫn bấm được, chấm điểm | viethung12062005 | 4 | W7 |
 
 ## US-057
 ### Bộ đánh giá chất lượng RAG — Must
@@ -1475,10 +1481,10 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
-| AI-14 | Bộ eval RAG phần 1: 50 câu hỏi + đoạn đáp án chuẩn từ kho tri thức mẫu | viethung12062005 | 3 | W5 |
-| AI-15 | Bộ eval RAG phần 2: thêm 50 câu (có câu không có đáp án trong tài liệu) | viethung12062005 | 3 | W6 |
-| AI-16 | Harness eval: Recall@5, MRR, groundedness, độ đúng trích dẫn, tỉ lệ từ chối đúng | viethung12062005 | 4 | W6 |
-| AI-18 | Chạy eval cho từng model trong chuỗi fallback và lập báo cáo so sánh | viethung12062005 | 3 | W7 |
+| AI-14 | Bộ eval RAG phần 1: 50 câu hỏi + đoạn đáp án chuẩn từ kho tri thức mẫu | viethung12062005 | 3 | W6 |
+| AI-15 | Bộ eval RAG phần 2: thêm 50 câu (có câu không có đáp án trong tài liệu) | viethung12062005 | 3 | W7 |
+| AI-16 | Harness eval: Recall@5, MRR, groundedness, độ đúng trích dẫn, tỉ lệ từ chối đúng | viethung12062005 | 4 | W7 |
+| AI-18 | Chạy eval cho từng model trong chuỗi fallback và lập báo cáo so sánh | viethung12062005 | 3 | W8 |
 
 ## US-058
 ### Bác sĩ nhận tóm tắt hồ sơ bệnh nhân — Should
@@ -1499,11 +1505,11 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
-| AI-19 | Thu thập dữ liệu cho tóm tắt bằng OBO: timeline, bệnh nền, dị ứng, kết quả bất thường; đánh số nguồn | viethung12062005 | 4 | W10 |
-| AI-20 | Prompt + schema đầu ra + bộ kiểm tra nguồn (loại ý không có nguồn hợp lệ) | viethung12062005 | 4 | W10 |
-| AI-21 | API tóm tắt (AI4): Idempotency-Key, cache 10 phút, nhãn AI, fallback structured-timeline | viethung12062005 | 4 | W10 |
-| WEB-32 | Panel tóm tắt hồ sơ: nhãn AI, nguồn bấm được sang bản ghi | viethung12062005 | 3 | W10 |
-| AI-32 | Test ma trận phân quyền và hợp đồng event cho ai-service | viethung12062005 | 4 | W11 |
+| AI-19 | Thu thập dữ liệu cho tóm tắt bằng OBO: timeline, bệnh nền, dị ứng, kết quả bất thường; đánh số nguồn | viethung12062005 | 4 | W7 |
+| AI-20 | Prompt + schema đầu ra + bộ kiểm tra nguồn (loại ý không có nguồn hợp lệ) | viethung12062005 | 4 | W7 |
+| AI-21 | API tóm tắt (AI4): Idempotency-Key, cache 10 phút, nhãn AI, fallback structured-timeline | viethung12062005 | 4 | W8 |
+| WEB-32 | Panel tóm tắt hồ sơ: nhãn AI, nguồn bấm được sang bản ghi | viethung12062005 | 3 | W8 |
+| AI-32 | Test ma trận phân quyền và hợp đồng event cho ai-service | viethung12062005 | 4 | W9 |
 
 ## US-059
 ### Hệ thống trích xuất dữ liệu từ tài liệu tải lên — Should
@@ -1522,13 +1528,13 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
-| PY-03 | Consumer CloudEvents Python: validate schema, inbox (Mongo/Postgres), retry/DLQ | viethung12062005 | 4 | W4 |
-| AI-22 | Mô hình job trích xuất + consumer document-uploaded + state machine + retry/DLQ | viethung12062005 | 4 | W9 |
-| AI-23 | Bước OCR bằng Tesseract (local); văn bản lưu Blob | viethung12062005 | 4 | W10 |
-| AI-24 | Phân loại + trích trường bằng LLM theo schema + validator giá trị/đơn vị + độ tin cậy | viethung12062005 | 4 | W10 |
-| AI-25 | API danh sách và chi tiết trích xuất (AI5) kèm vị trí trường để tô trên tài liệu | viethung12062005 | 3 | W10 |
-| DOC-10 | API nội bộ (D8, D9) + consumer patient-merged | viethung12062005 | 3 | W10 |
-| WEB-33 | Màn hình duyệt trích xuất: tô trường trên tài liệu gốc, sửa, chấp nhận/từ chối | viethung12062005 | 4 | W11 |
+| PY-03 | Consumer CloudEvents Python: validate schema, inbox (Mongo/Postgres), retry/DLQ | viethung12062005 | 4 | W3 |
+| DOC-10 | API nội bộ (D8, D9) + consumer patient-merged | viethung12062005 | 3 | W7 |
+| AI-22 | Mô hình job trích xuất + consumer document-uploaded + state machine + retry/DLQ | viethung12062005 | 4 | W8 |
+| AI-23 | Bước OCR bằng Tesseract (local); văn bản lưu Blob | viethung12062005 | 4 | W8 |
+| AI-24 | Phân loại + trích trường bằng LLM theo schema + validator giá trị/đơn vị + độ tin cậy | viethung12062005 | 4 | W8 |
+| AI-25 | API danh sách và chi tiết trích xuất (AI5) kèm vị trí trường để tô trên tài liệu | viethung12062005 | 3 | W9 |
+| WEB-33 | Màn hình duyệt trích xuất: tô trường trên tài liệu gốc, sửa, chấp nhận/từ chối | viethung12062005 | 4 | W9 |
 
 ## US-060
 ### Nhân viên duyệt kết quả trích xuất — Should
@@ -1547,10 +1553,10 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
-| AI-25 | API danh sách và chi tiết trích xuất (AI5) kèm vị trí trường để tô trên tài liệu | viethung12062005 | 3 | W10 |
-| AI-26 | API duyệt (AI6): tạo Observation bằng OBO sau khi người xác nhận; ghi editedFields | viethung12062005 | 4 | W10 |
-| AI-32 | Test ma trận phân quyền và hợp đồng event cho ai-service | viethung12062005 | 4 | W11 |
-| WEB-33 | Màn hình duyệt trích xuất: tô trường trên tài liệu gốc, sửa, chấp nhận/từ chối | viethung12062005 | 4 | W11 |
+| AI-25 | API danh sách và chi tiết trích xuất (AI5) kèm vị trí trường để tô trên tài liệu | viethung12062005 | 3 | W9 |
+| AI-26 | API duyệt (AI6): tạo Observation bằng OBO sau khi người xác nhận; ghi editedFields | viethung12062005 | 4 | W9 |
+| AI-32 | Test ma trận phân quyền và hợp đồng event cho ai-service | viethung12062005 | 4 | W9 |
+| WEB-33 | Màn hình duyệt trích xuất: tô trường trên tài liệu gốc, sửa, chấp nhận/từ chối | viethung12062005 | 4 | W9 |
 
 ## US-061
 ### Bộ đánh giá trích xuất tài liệu — Should
@@ -1567,8 +1573,8 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
-| AI-27 | Bộ tài liệu giả có nhãn cho trích xuất (xét nghiệm, đơn thuốc, chuyển viện) | viethung12062005 | 4 | W11 |
-| AI-28 | Eval F1 mức trường và phân loại + báo cáo | viethung12062005 | 3 | W11 |
+| AI-27 | Bộ tài liệu giả có nhãn cho trích xuất (xét nghiệm, đơn thuốc, chuyển viện) | viethung12062005 | 4 | W9 |
+| AI-28 | Eval F1 mức trường và phân loại + báo cáo | viethung12062005 | 3 | W10 |
 
 ## US-062
 ### Bệnh nhân đặt lịch qua chatbot — Could
@@ -1589,11 +1595,11 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
-| AI-29 | Bot đặt lịch: 4 tool, schema tham số, giới hạn 6 vòng và timeout 10 giây | viethung12062005 | 4 | W3 |
-| AI-30 | pending_action + API xác nhận (AI8): gọi $book/$cancel bằng token bệnh nhân, hết hạn 5 phút | viethung12062005 | 4 | W8 |
-| AI-31 | API chat đặt lịch (AI7) + fallback sang form khi mọi model lỗi | viethung12062005 | 3 | W8 |
+| AI-29 | Bot đặt lịch: 4 tool, schema tham số, giới hạn 6 vòng và timeout 10 giây | viethung12062005 | 4 | W9 |
+| AI-30 | pending_action + API xác nhận (AI8): gọi $book/$cancel bằng token bệnh nhân, hết hạn 5 phút | viethung12062005 | 4 | W9 |
+| AI-31 | API chat đặt lịch (AI7) + fallback sang form khi mọi model lỗi | viethung12062005 | 3 | W9 |
+| AI-32 | Test ma trận phân quyền và hợp đồng event cho ai-service | viethung12062005 | 4 | W9 |
 | WEB-34 | Widget chatbot đặt lịch có bước xác nhận (Could) | viethung12062005 | 4 | W9 |
-| AI-32 | Test ma trận phân quyền và hợp đồng event cho ai-service | viethung12062005 | 4 | W11 |
 
 ## US-063
 ### Huấn luyện và đăng ký mô hình dự đoán no-show — Should
@@ -1612,14 +1618,14 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
-| ML-01 | Sinh dữ liệu lịch hẹn có quy luật no-show (lead time, lịch sử vắng, giờ khám, kênh) | viethung12062005 | 4 | W3 |
+| ML-01 | Sinh dữ liệu lịch hẹn có quy luật no-show (lead time, lịch sử vắng, giờ khám, kênh) | viethung12062005 | 4 | W2 |
 | ML-02 | Feature engineering + chia train/validation theo thời gian | viethung12062005 | 4 | W3 |
 | ML-03 | Baseline Logistic Regression + metric (AUC, precision/recall tại ngưỡng) | viethung12062005 | 3 | W3 |
 | ML-04 | LightGBM + tìm tham số + MLflow tracking | viethung12062005 | 4 | W3 |
-| ML-05 | Cổng chất lượng và model registry: AUC ≥ 0,75 và hơn baseline mới được đăng ký alias production | viethung12062005 | 3 | W3 |
+| ML-05 | Cổng chất lượng và model registry: AUC ≥ 0,75 và hơn baseline mới được đăng ký alias production | viethung12062005 | 3 | W4 |
+| ML-08 | API M1 (xem dự đoán), M2 (model hiện hành), M3 (predict nội bộ) | viethung12062005 | 3 | W5 |
 | GOP-10 | Chart MLflow (tracking + registry) cho môi trường cluster | viethung12062005 | 3 | W6 |
-| ML-08 | API M1 (xem dự đoán), M2 (model hiện hành), M3 (predict nội bộ) | viethung12062005 | 3 | W7 |
-| ML-09 | Nạp lại model khi đổi alias production trong ≤ 60 giây không cần deploy | viethung12062005 | 2 | W7 |
+| ML-09 | Nạp lại model khi đổi alias production trong ≤ 60 giây không cần deploy | viethung12062005 | 2 | W6 |
 | MLO-01 | Pipeline huấn luyện ML trong CI + canary deploy model | viethung12062005 | 4 | W8 |
 
 ## US-064
@@ -1638,12 +1644,12 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
-| PY-03 | Consumer CloudEvents Python: validate schema, inbox (Mongo/Postgres), retry/DLQ | viethung12062005 | 4 | W4 |
+| PY-03 | Consumer CloudEvents Python: validate schema, inbox (Mongo/Postgres), retry/DLQ | viethung12062005 | 4 | W3 |
+| ML-06 | Consumer E1/E2/E3/E5/E7: ghi appointment_fact, cập nhật outcome và attendance_stats | viethung12062005 | 4 | W5 |
+| ML-07 | Chấm điểm khi nhận E1: dựng đặc trưng, dự đoán, lưu prediction, phát no-show-scored qua outbox | viethung12062005 | 4 | W5 |
+| ML-08 | API M1 (xem dự đoán), M2 (model hiện hành), M3 (predict nội bộ) | viethung12062005 | 3 | W5 |
 | ML-11 | Khởi tạo MongoDB ml (ADR-0014): patient_stats, appointment_facts, predictions (time-series nếu vCore hỗ trợ), inbox, outbox | viethung12062005 | 2 | W5 |
-| ML-06 | Consumer E1/E2/E3/E5/E7: ghi appointment_fact, cập nhật outcome và attendance_stats | viethung12062005 | 4 | W6 |
-| ML-07 | Chấm điểm khi nhận E1: dựng đặc trưng, dự đoán, lưu prediction, phát no-show-scored qua outbox | viethung12062005 | 4 | W7 |
-| ML-08 | API M1 (xem dự đoán), M2 (model hiện hành), M3 (predict nội bộ) | viethung12062005 | 3 | W7 |
-| ML-12 | Test hợp đồng: consume E1/E5 và phát E10; ML lỗi không ảnh hưởng nhắc lịch | viethung12062005 | 2 | W7 |
+| ML-12 | Test hợp đồng: consume E1/E5 và phát E10; ML lỗi không ảnh hưởng nhắc lịch | viethung12062005 | 2 | W6 |
 
 ## US-065
 ### Theo dõi drift và hiệu năng thực tế của mô hình — Should
@@ -1662,11 +1668,11 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
-| ML-21 | Bộ dữ liệu giả thứ hai có phân phối dịch chuyển (lead time dài hơn, tỉ lệ vắng tăng) | viethung12062005 | 3 | W4 |
-| ML-10 | Job drift hằng ngày chạy detector (ML-19, ML-20), xuất metric và cảnh báo | viethung12062005 | 3 | W8 |
-| ML-19 | Detector drift: PSI từng đặc trưng và điểm dự đoán so với dữ liệu huấn luyện | viethung12062005 | 4 | W8 |
-| ML-20 | Giám sát hiệu năng thực tế: ghép dự đoán với kết quả thật, AUC cuộn 14 ngày | viethung12062005 | 4 | W8 |
-| MLO-05 | Cảnh báo drift và AUC thực tế (Alertmanager) + panel dashboard MLOps | viethung12062005 | 3 | W8 |
+| ML-21 | Bộ dữ liệu giả thứ hai có phân phối dịch chuyển (lead time dài hơn, tỉ lệ vắng tăng) | viethung12062005 | 3 | W3 |
+| ML-19 | Detector drift: PSI từng đặc trưng và điểm dự đoán so với dữ liệu huấn luyện | viethung12062005 | 4 | W5 |
+| ML-20 | Giám sát hiệu năng thực tế: ghép dự đoán với kết quả thật, AUC cuộn 14 ngày | viethung12062005 | 4 | W5 |
+| ML-10 | Job drift hằng ngày chạy detector (ML-19, ML-20), xuất metric và cảnh báo | viethung12062005 | 3 | W9 |
+| MLO-05 | Cảnh báo drift và AUC thực tế (Alertmanager) + panel dashboard MLOps | viethung12062005 | 3 | W9 |
 
 ## US-071
 ### Dữ liệu huấn luyện có phiên bản và được kiểm tra — Should
@@ -1685,10 +1691,10 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
-| ML-13 | Dataset Parquet có phiên bản: ghi hash dataset vào run MLflow, dựng lại model từ hash | viethung12062005 | 3 | W4 |
-| ML-15 | Package đặc trưng dùng chung cho huấn luyện và phục vụ | viethung12062005 | 3 | W4 |
-| ML-14 | Kiểm tra dữ liệu trước khi train (schema, khoảng, tỉ lệ thiếu, rò rỉ thời gian) bằng pandera | viethung12062005 | 3 | W5 |
-| ML-16 | Test chống lệch train/serve: cùng mẫu cho đầu ra khớp giữa hai đường | viethung12062005 | 3 | W7 |
+| ML-13 | Dataset Parquet có phiên bản: ghi hash dataset vào run MLflow, dựng lại model từ hash | viethung12062005 | 3 | W3 |
+| ML-14 | Kiểm tra dữ liệu trước khi train (schema, khoảng, tỉ lệ thiếu, rò rỉ thời gian) bằng pandera | viethung12062005 | 3 | W3 |
+| ML-15 | Package đặc trưng dùng chung cho huấn luyện và phục vụ | viethung12062005 | 3 | W3 |
+| ML-16 | Test chống lệch train/serve: cùng mẫu cho đầu ra khớp giữa hai đường | viethung12062005 | 3 | W5 |
 | MLO-02 | Image huấn luyện tái lập được: pin phiên bản thư viện, seed, image cố định, quét lỗ hổng | viethung12062005 | 3 | W8 |
 
 ## US-072
@@ -1708,8 +1714,8 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
-| ML-17 | Đánh giá theo nhóm con (chuyên khoa, nhóm tuổi, kênh) + calibration + độ trễ dự đoán | viethung12062005 | 4 | W4 |
-| ML-18 | Sinh model card tự động khi đăng ký model | viethung12062005 | 3 | W5 |
+| ML-17 | Đánh giá theo nhóm con (chuyên khoa, nhóm tuổi, kênh) + calibration + độ trễ dự đoán | viethung12062005 | 4 | W3 |
+| ML-18 | Sinh model card tự động khi đăng ký model | viethung12062005 | 3 | W4 |
 
 ## US-073
 ### Triển khai model mới bằng canary tự động — Should
@@ -1729,8 +1735,8 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
-| ML-24 | Chế độ shadow trong serving: model candidate chấm điểm song song, chỉ ghi nhận, không dùng kết quả | viethung12062005 | 3 | W7 |
-| ML-25 | Xuất metric cho phân tích canary: tỉ lệ lỗi, p95, phân phối điểm, đồng thuận, gắn nhãn phiên bản | viethung12062005 | 3 | W8 |
+| ML-24 | Chế độ shadow trong serving: model candidate chấm điểm song song, chỉ ghi nhận, không dùng kết quả | viethung12062005 | 3 | W6 |
+| ML-25 | Xuất metric cho phân tích canary: tỉ lệ lỗi, p95, phân phối điểm, đồng thuận, gắn nhãn phiên bản | viethung12062005 | 3 | W6 |
 | MLO-03 | Argo Rollouts canary cho ml-service + AnalysisTemplate (Prometheus), tự tăng tỉ lệ hoặc rollback | viethung12062005 | 6 | W8 |
 
 ## US-074
@@ -1750,8 +1756,8 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
-| ML-22 | Logic kích hoạt huấn luyện lại: điều kiện, cooldown 7 ngày, ≥ 500 mẫu nhãn mới, chống chạy chồng | viethung12062005 | 3 | W8 |
-| ML-23 | Job huấn luyện lại: train → kiểm tra dữ liệu → cổng chất lượng → đăng ký alias candidate, không bao giờ tự đổi production | viethung12062005 | 4 | W8 |
+| ML-22 | Logic kích hoạt huấn luyện lại: điều kiện, cooldown 7 ngày, ≥ 500 mẫu nhãn mới, chống chạy chồng | viethung12062005 | 3 | W6 |
+| ML-23 | Job huấn luyện lại: train → kiểm tra dữ liệu → cổng chất lượng → đăng ký alias candidate, không bao giờ tự đổi production | viethung12062005 | 4 | W6 |
 | MLO-04 | Điều phối huấn luyện lại trên cluster: CronJob/KEDA nhận yêu cầu từ ML-22, chạy ML-23, theo dõi và audit | viethung12062005 | 5 | W8 |
 
 ## US-066
@@ -1777,8 +1783,10 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 | WEB-02 | Client API: gắn token, Idempotency-Key, If-Match/ETag, ánh xạ OperationOutcome/Problem Details sang thông điệp | viethung12062005 | 3 | W4 |
 | IAC-16 | Hạ tầng cho Keycloak (ADR-0017) | viethung12062005 | 4 | W6 |
 | WEB-10 | Pipeline + chart cho web | viethung12062005 | 2 | W6 |
-| IAM-01 | Keycloak trên cụm (ADR-0017) | viethung12062005 | 8 | W7 |
-| IAM-02 | Tài khoản dịch vụ và token exchange | viethung12062005 | 6 | W7 |
+| IAM-01 | Keycloak trên cụm (ADR-0017): chart, GitOps app, realm shp as code | viethung12062005 | 4 | W7 |
+| IAM-02 | Tài khoản dịch vụ: client credentials cho /internal theo từng service | viethung12062005 | 3 | W7 |
+| IAM-06 | Keycloak an toàn: Argon2id, chính sách mật khẩu, khóa chống dò, console quản trị nội bộ, sao lưu | viethung12062005 | 4 | W7 |
+| IAM-07 | Token exchange RFC 8693 cho ai (thay mặt người dùng) | viethung12062005 | 3 | W7 |
 
 ## US-067
 ### Khôi phục dữ liệu về một thời điểm — Must
@@ -1817,7 +1825,7 @@ Mỗi AC trong [functional-requirements.md](functional-requirements.md) phải t
 
 | Task | Việc | Người | Giờ | Tuần |
 |---|---|---|---|---|
-| GW-02 | Xác thực + rate limit theo người dùng | viethung12062005 | 4 | W7 |
+| GW-02 | Xác thực + rate limit theo người dùng | viethung12062005 | 4 | W2 |
 | PRD-10 | Script k6: tìm slot + đặt lịch (kịch bản 1x/5x/10x) | viethung12062005 | 4 | W8 |
 | PRD-11 | KEDA cron scale trước 07:00 + HPA cho scheduling | viethung12062005 | 1 | W8 |
 | PRD-01 | Load test 1x/5x/10x + báo cáo | viethung12062005 | 6 | W10 |
