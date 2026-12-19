@@ -39,7 +39,7 @@
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <!-- Phiên bản tra trên Maven Central ngày 2026-10-28 (docs/04-devops/progress-log.md, Phần J) -->
     <hapi-fhir.version>8.12.1</hapi-fhir.version>
-    <json-schema-validator.version>3.0.8</json-schema-validator.version>
+    <json-schema-validator.version>3.0.9</json-schema-validator.version>
     <cloudevents.version>5.1.0</cloudevents.version>
     <archunit.version>1.5.1</archunit.version>
     <spotless.version>3.10.4</spotless.version>
