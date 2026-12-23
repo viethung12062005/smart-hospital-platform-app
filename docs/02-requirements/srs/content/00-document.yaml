@@ -3,15 +3,15 @@ document:
   system: Smart Hospital Platform
   subtitle: Platform for appointment booking, clinical records, patient documents and an AI assistant for hospitals
   version: "0.96"
-  team: Smart Hospital Platform
-  prepared_by: Business Analyst - Smart Hospital Platform
+  team: Team 12
+  prepared_by: Business Analyst - Team 12
   date_text: October 2026
   approval_text: >-
     The signatures on this document express the agreement between the development team and the approver on the content of the
     "Smart Hospital Platform Software Requirements Specification". Any change after approval must go through a change request
     and be recorded in the Change History table.
   approvals:
-    - ["Author", "System Architect & Lead Engineer (viethung12062005)"]
+    - ["Author", "Business Analyst (Team 12)"]
     - ["Reviewer", "System Architect / Team Lead"]
     - ["Reviewer", "Development team representative"]
     - ["Approver", "Course instructor"]
